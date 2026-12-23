@@ -1,17 +1,17 @@
 {
-  "run_id": "f9e70b456f",
-  "generated_at_ist": "23 Dec 2026, 11:08:11 PM IST",
-  "duration_seconds": 9.08,
+  "run_id": "15cc56e15b",
+  "generated_at_ist": "23 Dec 2026, 11:53:52 PM IST",
+  "duration_seconds": 6.95,
   "market_session": "After-Market / Overnight Prep",
   "agent1_nifty50": {
     "agent_id": "agent_1",
     "agent_name": "Nifty 50 Constituents Scanner",
-    "sentiment": "Positive",
-    "score": 10.7,
-    "positive_count": 10,
-    "negative_count": 1,
-    "neutral_count": 39,
-    "summary": "Nifty 50 breadth is Positive: 10 Positive, 1 Negative, 39 Neutral. Leaders: ADANIPORTS, BEL, ONGC, ULTRACEMCO.",
+    "sentiment": "Neutral",
+    "score": 7.4,
+    "positive_count": 9,
+    "negative_count": 3,
+    "neutral_count": 38,
+    "summary": "Nifty 50 breadth is Neutral: 9 Positive, 3 Negative, 38 Neutral. Leaders: ADANIPORTS, BEL, ONGC, ULTRACEMCO.",
     "stocks": [
       {
         "symbol": "ADANIPORTS",
@@ -23,7 +23,7 @@
         "volume_ratio": 0.38,
         "rsi_14": 38.32,
         "sentiment": "Positive",
-        "score": 39.8,
+        "score": 36.0,
         "bulk_order": {
           "status": "Neutral",
           "summary": "No fresh bulk order / deal wins",
@@ -31,11 +31,11 @@
         },
         "major_changes": {
           "status": "Positive",
-          "summary": "Corporate/regulatory news leans positive (3 signals)",
+          "summary": "Corporate/regulatory news leans positive (4 signals)",
           "highlights": [
             "ADANIPORTS Outlook for the Week",
-            "Adani Ports Q1FY27 profit rises 10%; S&P upgrades rating to BBB",
-            "Adani Ports' Vizhinjam Stake Sale to TiL Faces Kerala Scrutiny Over Security, Monopoly Concerns"
+            "Adani Ports & Special Economic Zone Ltd Market Cap – NSE:ADANIPORTS",
+            "Adani Ports Q1FY27 profit rises 10%; S&P upgrades rating to BBB"
           ]
         },
         "quarterly_results": {
@@ -51,6 +51,17 @@
             "source": "Equitypandit",
             "published": "Fri, 18 Dec 2026 08:00:00",
             "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5FT1l3UUZHRzNza24zRnFmeEVkVW9yMVRQb3R3WHVtenRUbFVPTUhwdHNEQklodFRUOWtQLUhzOHBJSThYYk9qNVZJdy1xcjlkeE9NUm5mUmk4SE9XUS1hZ0ZfX09VckFpR25ZWnNR?oc=5",
+            "sentiment": "Neutral",
+            "score": 0.0,
+            "tags": [
+              "Major Change"
+            ]
+          },
+          {
+            "title": "Adani Ports & Special Economic Zone Ltd Market Cap – NSE:ADANIPORTS",
+            "source": "TradingView",
+            "published": "Wed, 23 Dec 2026 07:32:57",
+            "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFB5WG1NWTNPMnMydWxvRzdNdy1NQTVwaV80R2l3U1VNX1JINFktaE9YYXlwMVNIODEtMXQtanF6bHlSV2pleHA1dUNGakpkNTlCaW1pU1UxWjhlSXpiZjRjS0RTaFZDNHg4VGVYWGdaT3pUd0QwTlRac1c3bE1GZw?oc=5",
             "sentiment": "Neutral",
             "score": 0.0,
             "tags": [
@@ -428,16 +439,109 @@
         ]
       },
       {
-        "symbol": "EICHERMOT",
-        "name": "Eicher Motors",
+        "symbol": "BAJAJ-AUTO",
+        "name": "Bajaj Auto",
         "sector": "Auto",
-        "last_price": 8404.0,
-        "change_pct": 0.5,
-        "five_day_change_pct": -0.31,
-        "volume_ratio": 0.51,
-        "rsi_14": 63.68,
-        "sentiment": "Positive",
-        "score": 15.5,
+        "last_price": 10350.0,
+        "change_pct": -0.09,
+        "five_day_change_pct": -1.24,
+        "volume_ratio": 0.63,
+        "rsi_14": 45.89,
+        "sentiment": "Negative",
+        "score": -14.9,
+        "bulk_order": {
+          "status": "Neutral",
+          "summary": "No fresh bulk order / deal wins",
+          "highlights": []
+        },
+        "major_changes": {
+          "status": "Negative",
+          "summary": "Corporate/regulatory news leans negative (4 signals)",
+          "highlights": [
+            "Weekly Recap: Bajaj Auto gets tax demand and UBS sees 30% volume ABS exposure",
+            "Kotak downgrades TVS Motor, retains 'Sell' on Hero MotoCorp, Bajaj Auto despite raising FY27...",
+            "Bajaj Auto Ltd. Upgraded to Buy on Strong Fundamentals and Improving Technicals"
+          ]
+        },
+        "quarterly_results": {
+          "status": "Negative",
+          "summary": "Quarterly earnings cue leans negative (3 signals)",
+          "highlights": [
+            "TVS to Bajaj Auto: Kotak lifts FY27 volume growth outlook, remains cautious on automakers",
+            "Kotak downgrades TVS Motor, retains 'Sell' on Hero MotoCorp, Bajaj Auto despite raising FY27...",
+            "Half Yearly Results, Half yearly Earnings for Roni Households"
+          ]
+        },
+        "headlines": [
+          {
+            "title": "TVS to Bajaj Auto: Kotak lifts FY27 volume growth outlook, remains cautious on automakers",
+            "source": "The Financial Express",
+            "published": "Fri, 18 Dec 2026 12:27:45",
+            "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNMHJ6cTF2dzRtX0pneUpFcDQ1S0ZGRTRpU3BJMFZOeVhOV2VPcjk0TWVPN0lkR2JhanF0cVRzZW51NHU3a19DY0lqcGctUWVZdU1VUnZYTnpBVUZvZnVRanJlaVYyVk9xUm9UMnR2Y1RhTFJndHFualFGU3BzbXF2V08xZDNGT0tET0RJTU1wbVdfWW1EWXRMRDRqS0pPbjJMVmdwbHhBRHNrXzJiOXZzRVdSdzhnNE1nZVhDYjdya25sdElUNmxRUWdjazRMMFdmMnfSAdgBQVVfeXFMTUFxdWNScHNNMWNTZVZNNnFOUDRLVFBKcGxEYWxoUjdUYXd3d1RqeXBnb2FrSVh4cHEwQzE3czBGQzdOVS1aaWxQb0lONGRuSG16WHhUelhsd0R0YkhlQjRETlVuVW1qQm5KUkw0eFdoS0xXanVja0lyOVJsbUZqU1NQWGVHNFVESmZ4WjRKdnJ5aWNLMm4wa1o0WDlGSU9wYm1ndEpwa1lxdTlISXlzcFktN2szWUlUT1lqOXZmX3hkb25TTUxrRlFEZTdWMUdaandiLXlVSWRN?oc=5",
+            "sentiment": "Neutral",
+            "score": 0.0,
+            "tags": [
+              "Quarterly Results"
+            ]
+          },
+          {
+            "title": "Weekly Recap: Bajaj Auto gets tax demand and UBS sees 30% volume ABS exposure",
+            "source": "TradingView",
+            "published": "Mon, 21 Dec 2026 01:00:00",
+            "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPTnFqdFpBUTA4VVhWS0lxYUNBZnktcGQ2T3dKV01Ya3B3djFIeHJ6ajlQNlVEd3J4U1d2cU5QVF9udVdlT1hzWXRReVF0bWdBTjQyXzdBbXllOWlzeGdqUkVmQW9OTWxGcU1hS2kySHBibENPYlVHaXc5RjFrRnFrZXl6QXFvWTlja2JlVEY2ZnN2XzNKLUtoeGZRMTNCWHVoeFFOTlpMWjVWeVBNTDBib0pMRW1XS1lUaldSUGNTNjhTZ012WnY2S1NLVzcwZ2Nyd1RN?oc=5",
+            "sentiment": "Negative",
+            "score": -2.9,
+            "tags": [
+              "Major Change"
+            ]
+          },
+          {
+            "title": "Kotak downgrades TVS Motor, retains 'Sell' on Hero MotoCorp, Bajaj Auto despite raising FY27...",
+            "source": "Moneycontrol.com",
+            "published": "Thu, 17 Dec 2026 05:57:06",
+            "link": "https://news.google.com/rss/articles/CBMikwJBVV95cUxPekNubEw0QURuTHhjMEtDd3V1REN2bGVvRmo4MzRaQTVqSHlNdUEzaElfNG16Snc3b0J4bkw0RXBfaVMtNDVxcEFMRTUtOEpLVEV4bHI1X3dQQ0JjODZybTBuZXdETVVsOEptblBNTUxQZFlXbnFEMFFsRHRLeElTMHQtUGlycmJIRnR1TGN1X3FudUxReDdYMlQ4cnFzQkFRS3llZ1Jmbk1nS3NEOXlzQXlZSmxLRkl1TkxRY2hMMDE0OEl3Q2dPOE1KdTlFTWR2WDlFakVkTV95N21JRDNpLV9BbDFFc0s3czl2cllvanh2ZkllVkZHMlluY053T3JYZ0NJb0NXbzNNX1djVUtLbjcyd9IBmAJBVV95cUxNN0JtRzdkYjBlX2FPMjRsS0xtVEpDLXlHbFowemhEaGVhQmRncVc3bWNOYXI0eTdQS1JRWTAwRGhrQkxKdEVqbHVUZlNDZE93TTZRTUotX2xhZUY2dHNfWFJxQ1ExeEo2YlhCblFCX0pJZTNsM3BiQ1BtU3pLSm1iekNzVXA1c0Q3R1I2dGlKTkVURTlNaEg5Y3JmVG5EYlQ5cDBPY1h1RnNCWUJ3RkEyelRCanFUeDM5c0NuakdGdVpTOWtBc1NSQWxtakJiNFdoeXdpOW9qTkpvUHlmY0I2RzB3TVN1QkptbEFBeUJlY1c5TE5uS1ZleWJVYWlzQk00Y3V6dzdKREswbU0tazAydTZsODNrVjUw?oc=5",
+            "sentiment": "Negative",
+            "score": -4.3,
+            "tags": [
+              "Major Change",
+              "Quarterly Results"
+            ]
+          },
+          {
+            "title": "Bajaj Auto Ltd. Upgraded to Buy on Strong Fundamentals and Improving Technicals",
+            "source": "MarketsMojo",
+            "published": "Mon, 21 Dec 2026 02:46:57",
+            "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOUXhXLWNVVW1wQXNMbzJsd1FQXzBlY3p2YU8wZGhWVWtWQVlPampuX2JzTGNDWWdEenpqRjl5RTdxWTVNQlJzQ2dqNlJ4Skdpa1lxdHRXNTlUUk1fMUhSREw1Xzlib1lYbV81UlRzVUxlSGVwcDBiOFFNTFBOZTBRWVptcnBqS3RTTlFEa3lLUXgtYldSRjZVREgxM1VJZjlOanFjU2RXQmVYZGJZWWZJSk8wR3ZmanZwbDZSX2ZhZ1M2SkVvTjFWT2QwSVBnZjBwRVZhc2xuUQ?oc=5",
+            "sentiment": "Positive",
+            "score": 1.9,
+            "tags": [
+              "Major Change"
+            ]
+          },
+          {
+            "title": "Wipro buyback to Vedanta demerger: 8 major corporate actions that made headlines in 2026",
+            "source": "Upstox",
+            "published": "Fri, 18 Dec 2026 05:18:43",
+            "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPVFdtYko0X0tMVG9BLWJhSF9CYVpBdzBfTlRoU01hRjVwVHZWczVfUExRNEoySGhjb0hIcVU0VHpkUmozUTB1QmVOcUFTVlFfbGVyS3RhRkJFUVZzZ3N4RWZvVFR3Y09Ta3VXZDN2WHFTSVd1eHNDSkRsNllNZW9vU2dkLTRsUDREX1ZzLXppSlBKQzBFSWNLdHBTU3M0Qlc2cElVMkYwUGI2TGF1TnZldUZONm9Cd0tENl9jR3E3dVlIWlA5UmhuMFJXODVTakE3cTJ5cWNXSmpYRGp3ZV81UkxtMjY1cmtLSnFISw?oc=5",
+            "sentiment": "Positive",
+            "score": 2.1,
+            "tags": [
+              "Major Change"
+            ]
+          }
+        ]
+      },
+      {
+        "symbol": "COALINDIA",
+        "name": "Coal India",
+        "sector": "Metals & Mining",
+        "last_price": 382.4,
+        "change_pct": -1.53,
+        "five_day_change_pct": 0.05,
+        "volume_ratio": 1.25,
+        "rsi_14": 40.66,
+        "sentiment": "Negative",
+        "score": -14.1,
         "bulk_order": {
           "status": "Neutral",
           "summary": "No fresh bulk order / deal wins",
@@ -445,68 +549,61 @@
         },
         "major_changes": {
           "status": "Neutral",
-          "summary": "Corporate/regulatory news leans neutral (1 signal)",
-          "highlights": [
-            "HDFC Bank, SBI, Eicher Motors, Eternal, Paytm: Emkay's Top Stock Picks For 2027 As It Sees 15% Nifty Upside | Check Full List"
-          ]
+          "summary": "No major management, M&A, or regulatory shock",
+          "highlights": []
         },
         "quarterly_results": {
-          "status": "Positive",
-          "summary": "Quarterly earnings cue leans positive (2 signals)",
+          "status": "Negative",
+          "summary": "Quarterly earnings cue leans negative (1 signal)",
           "highlights": [
-            "Eicher Motors Q2FY27: Revenue up 20% to ₹7,422 crore, PAT rises 15%",
-            "Eicher Motors Share Price Analysis 2027: Q2, Levels, Risks"
+            "2 Blue-Chip PSU stocks near 52-week lows. One yields 6.83% and trades at 7.2x earnings"
           ]
         },
         "headlines": [
           {
-            "title": "[NSE Filing] General Updates",
+            "title": "[NSE Filing] Trading Window",
             "source": "NSE Filing",
-            "published": "23-Dec-2026 17:41:16",
-            "link": "https://nsearchives.nseindia.in/corporate/EICHERMOT_23122026174057_SEBI_DisclosureBounce23122026Signed.pdf",
+            "published": "23-Dec-2026 14:48:22",
+            "link": "https://nsearchives.nseindia.in/corporate/COALINDIA_23122026144743_TWC.pdf",
             "sentiment": "Neutral",
             "score": 0.0,
             "tags": []
           },
           {
-            "title": "Eicher Motors Share Price - Live NSE: EICHERMOT Stock Price & Chart",
-            "source": "Upstox",
-            "published": "Wed, 23 Dec 2026 08:29:24",
-            "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9pOTR6MUtLaU9iZ3l6QVAxNVpGYUdyaWI5TVFnRGVUQ1V4TVl5VGtsWklwV3JONHFqOW5fMlNsR2pEczQxaGVibnp0Z0xQYk9IeVVwNjBSQkc4YlNieFFLSktoR2Qwb2M?oc=5",
-            "sentiment": "Neutral",
-            "score": 0.0,
+            "title": "Coal India Dividend: Check Dividend History, Record, Ex-Dividend & Announcement Date",
+            "source": "Kotak Neo",
+            "published": "Tue, 22 Dec 2026 21:01:53",
+            "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBrTGtOMER2SUxOWEJGQUoyQTdwZnkySDZDaWRwMVQ4MUhQdDAyd0ktdmZ5R2R6SjhMdmMtZ1FJNnRPTjhPeXJkVEdBb2JiSXlWenJXU09ka1hvdmt2dF9leEhMSE9LVlpZQ1BNaXJ4X2pjVW8?oc=5",
+            "sentiment": "Positive",
+            "score": 1.2,
             "tags": []
           },
           {
-            "title": "EICHERMOT Outlook for the Week",
+            "title": "COALINDIA Outlook for the Week",
             "source": "Equitypandit",
             "published": "Fri, 18 Dec 2026 08:00:00",
-            "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9RMTByazV6Y2t1UUc4c0IxTWp3Nlg5Tm5ISXBhdjdPQjZvLU5zNzBBc2wtR2ZfLUFQc01kd0YyQ3VWNkFOVWlRM3lTd0Z4VGdOTkk0SnNvTGx6SmxMQk45b2tZUDgzM3R0ZXQ3Rw?oc=5",
+            "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5NVnlSSGhvcUg5MGhOTW5fV01CWXYxcm80WVhtQ0U5SHNOSmJUbGJLVDU2Y19WRzBxU1l1bUs4eVA4THFJRHZrOTlnQlR2ZTZRRktidk0yVmhHVjk1SnZtZG10Uld4MVlGdE8wag?oc=5",
             "sentiment": "Neutral",
             "score": 0.0,
             "tags": []
           },
           {
-            "title": "HDFC Bank, SBI, Eicher Motors, Eternal, Paytm: Emkay's Top Stock Picks For 2027 As It Sees 15% Nifty Upside | Check Full List",
-            "source": "NDTV Profit",
-            "published": "Wed, 23 Dec 2026 01:40:07",
-            "link": "https://news.google.com/rss/articles/CBMinwJBVV95cUxNMnY1T204bTNXRkZwRUdPcGZZR19iZ21uM293dmVKVmZLRkxoYjFBem9ySW5YQzFFMmxydFAxUGp4T2RkamFDYmtEYVhGN1VXMks5VUxaQWVjYVR6RlJBc01tc2twZEk1Z3hGazRXZ1hsZDlBN2RCcE5GNGJIN3BsazdCbEVfanFEdzFhYlNUbFpIMVYyZlZ2RElqQWY1V2pPaXJfYmliT1NaSkxKbU5lWWQ2c1JqWHd4MDRfa01CSHpNUzllVktlSE1fWGgteUNYT2pZZjBkdnctbUpqUGtJZkFmRUF4aHY3X2tzZFBiczVzUERNd01JWlZMRklRUDdDRTNFN0JlckJWdnZOSkRvUWd0aWJmVDRiNXhTX1Q1NNIBpwJBVV95cUxONVgwT09MREY5UXIzSlFuY2wwZ2l1am1XM3Z3WUVUaG5vTzZFVDh5RUlMbVJBajV4QmwwVS1GREE2N1liUTZwb1ZLN3N1Zl81SlN5clFfRFluSllHRXVwRHQyRld6ZW1sVHQ1eU43VDVhSzJCWlcwMmVUSnF0R0ZNazhuZ01LR1hvYndmY2ZtdllZdkVMSjROU1dyeWdjaUNGOHozUGVwSEJKUVhFTTJ0TmtPNDFvVjRjN3JsWVYzWmhDbTdXQWE0UmdRM2ZKTHBxVXZ6U3pWdGNraXBlN0RudzkwbWdfVHJZNUpPT2Jtc1VMUVBZZDZMeUM4STlkdjFpRWxlLVdnQU0wLXBfRmw2R2tKMUJtWjlkOE93eWVqVGRYM2JlWVJV?oc=5",
+            "title": "MAHANADI COALFIELDS LTD Share Price",
+            "source": "Upstox",
+            "published": "Wed, 23 Dec 2026 08:16:26",
+            "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5QbzVtVHlHdDFtTVVTWWJzMHA2dmZTbEVQZkdYdzNWV2d0RWdPaVpzbWdNWm53MFRYTkJvZFcwaUJ3ZU5NZ0JBOVBmS3Zack5RTUlaUEI2cFI5dkhROWtuWHg3N0FEZmVRNl9tbWdNTQ?oc=5",
             "sentiment": "Neutral",
             "score": 0.0,
-            "tags": [
-              "Major Change"
-            ]
+            "tags": []
           },
           {
-            "title": "Eicher Motors Q2FY27: Revenue up 20% to ₹7,422 crore, PAT rises 15%",
-            "source": "scanx.trade",
-            "published": "Tue, 22 Dec 2026 09:53:08",
-            "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPMl80NjIxRmpjQjAzd1JTb0tyRWwwT1dRaWNKWk54b2ZkZnl1Q0xRdzBNYTJWejBlbG92djY3VFRiaXc3VUNEMGZLSzJ3d3FwNER5TnRQYTBXV3QzcXpoRmNzYXFRRERSd3ZiVHZ3MGhmWlluekhtalpabndDbUlXV1AwOUQyRmF3VFRHejJnQ3RRQm5LRnhnXzI3RjFTZjA5MGZTRk1FRDVKS0dBRVU3aTRxYw?oc=5",
-            "sentiment": "Positive",
-            "score": 4.2,
-            "tags": [
-              "Quarterly Results"
-            ]
+            "title": "Coal India Balance Sheet Explained | Coal India Financial Statement Analysis & Accounts - Moneycontrol",
+            "source": "Moneycontrol.com",
+            "published": "Mon, 21 Dec 2026 17:46:14",
+            "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQZW1QbWoySVRiT3JXR25QWGNGZk1SdGhuN2hTaHUxNExuU2I3S1J3Y0tyNG1aSklvVWZGVTZ3Rng5eTltZ2RRcVBZT1pYYnVrLWNxRXdXVV9Id1ZlVVVFQzR3cDBhcEFodkliYXFaVjVfSl9Ndm5mZHowcXJBNm5TZEV3?oc=5",
+            "sentiment": "Neutral",
+            "score": 0.0,
+            "tags": []
           }
         ]
       },
@@ -558,15 +655,6 @@
             "tags": []
           },
           {
-            "title": "GRASIM Share Price Today - Grasim Industries on NSE/BSE",
-            "source": "scanx.trade",
-            "published": "Wed, 23 Dec 2026 08:37:43",
-            "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9FaXpBenBWczU0XzZkSVY3Mi1xS1NvRGJKc1lYWERkRXFZeU5vNjFyNUFHc2pFUmt2aUpvcUFvVlBNNGFYLTZaM3kzZWREZVVyNTVfMFBRR3E0clNUWFE?oc=5",
-            "sentiment": "Neutral",
-            "score": 0.0,
-            "tags": []
-          },
-          {
             "title": "Stocks to Watch Today, Dec 23: Grasim's ₹17,200 Crore Deal, Vedanta Aluminium Buyback, NBCC in Focus",
             "source": "NiftyTrader",
             "published": "Wed, 23 Dec 2026 02:55:28",
@@ -576,6 +664,15 @@
             "tags": [
               "Major Change"
             ]
+          },
+          {
+            "title": "GRASIM Share Price Today - Grasim Industries on NSE/BSE",
+            "source": "scanx.trade",
+            "published": "Wed, 23 Dec 2026 08:37:43",
+            "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9FaXpBenBWczU0XzZkSVY3Mi1xS1NvRGJKc1lYWERkRXFZeU5vNjFyNUFHc2pFUmt2aUpvcUFvVlBNNGFYLTZaM3kzZWREZVVyNTVfMFBRR3E0clNUWFE?oc=5",
+            "sentiment": "Neutral",
+            "score": 0.0,
+            "tags": []
           },
           {
             "title": "GIFT Nifty down 25 pts; Svatantra Microfin, Grasim, L&T, Maruti, DRL, NSE among top stocks in focus",
@@ -671,95 +768,6 @@
         ]
       },
       {
-        "symbol": "AXISBANK",
-        "name": "Axis Bank",
-        "sector": "Banking",
-        "last_price": 1401.1,
-        "change_pct": 0.44,
-        "five_day_change_pct": -2.7,
-        "volume_ratio": 0.81,
-        "rsi_14": 48.97,
-        "sentiment": "Positive",
-        "score": 12.3,
-        "bulk_order": {
-          "status": "Neutral",
-          "summary": "No fresh bulk order / deal wins",
-          "highlights": []
-        },
-        "major_changes": {
-          "status": "Positive",
-          "summary": "Corporate/regulatory news leans positive (6 signals)",
-          "highlights": [
-            "Axis Bank Share Price - Live NSE: AXISBANK Stock Price & Chart",
-            "Axis Bank Q3 Results: Date, Dividend News, Earnings Call, Share Price History And More",
-            "AXISBANK Outlook for the Week"
-          ]
-        },
-        "quarterly_results": {
-          "status": "Positive",
-          "summary": "Quarterly earnings cue leans positive (1 signal)",
-          "highlights": [
-            "Axis Bank Q3 Results: Date, Dividend News, Earnings Call, Share Price History And More"
-          ]
-        },
-        "headlines": [
-          {
-            "title": "[NSE Filing] Shareholders meeting",
-            "source": "NSE Filing",
-            "published": "23-Dec-2026 19:56:58",
-            "link": "https://nsearchives.nseindia.in/corporate/Swati_23122026195546_SEIntimation_Final_signed_2312.pdf",
-            "sentiment": "Neutral",
-            "score": 0.0,
-            "tags": []
-          },
-          {
-            "title": "Axis Bank Share Price - Live NSE: AXISBANK Stock Price & Chart",
-            "source": "Upstox",
-            "published": "Tue, 22 Dec 2026 19:29:23",
-            "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1sRHdudklyeHpNVkNfMmpDYkhZLVo3VXBVUjByU0JkekxYNUVNMFphV0R5Vi1vQUd1YVBRU3llVDRCLTcwSnRTMnktT2VvaTVHVWZkSXB6Ylh2cnRpU0J6Y2pJOUVPRDQ?oc=5",
-            "sentiment": "Neutral",
-            "score": 0.0,
-            "tags": [
-              "Major Change"
-            ]
-          },
-          {
-            "title": "Axis Bank Q3 Results: Date, Dividend News, Earnings Call, Share Price History And More",
-            "source": "NDTV Profit",
-            "published": "Tue, 22 Dec 2026 09:49:11",
-            "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOSExOdy1HeElGY2VhVmI5LTRZYmg5YmJrZnY2RGE1X1hWVDZ6TEJmdWxQWkZqOHBwcTNIaGNQWVowc05JOXJlTmw5TGcxRnBzRmV1bXJJaFJDR2d5aWJBZG1mSnFVQTFDaGVYejJZTTdWQUZFNW1MZnBkR0E3eDdWdUN2MVJfUDBnNG1Pc2FNY0RoaUlzUS1jX08wQ0lPQ3Z6M2dmYlpjQXdQbHp4NTBtZEtjMHkweVVEdzJ0am9qX2RfYzE50gHMAUFVX3lxTE1mUkFoZ1A4bktyenZVQkNnUFRjTjd1Tld1bWR0dlFnT3ZnQnRseWZkbDhwMTNkVnVsVVRJNXBsSXUtclpWQjhUNnpjUnNoczBSZFdibGN3Yldpd3RqWmJyYnVPQU1wa2VFSlBsYlprbzV0WkRHbnFIVktTMDMyZ3JwZEZ5c1AyOG52eEk5ZUFkNEJkSVZMSm5kTkVhTFJpMmhBZHEzSGkzUEVDeXdFSWxpaGRaS0dlRXpiNXQ1bjBVdjJlVEpyMDdMZFZ1VA?oc=5",
-            "sentiment": "Positive",
-            "score": 1.2,
-            "tags": [
-              "Major Change",
-              "Quarterly Results"
-            ]
-          },
-          {
-            "title": "AXISBANK Outlook for the Week",
-            "source": "Equitypandit",
-            "published": "Fri, 18 Dec 2026 08:00:00",
-            "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1ORjhPMlNBMUI5OWJleXpwZlpHWXRHa0xaeXlnUWR5RElFOEhQOGZEZVpsU0V4dDlvUGxOc2dZbTVZX0tSM0tZaEVxMzl6Z2psSnRCQTNtTEJkSGNyQ1Znc0kzNXZUUXhtQVdJ?oc=5",
-            "sentiment": "Neutral",
-            "score": 0.0,
-            "tags": [
-              "Major Change"
-            ]
-          },
-          {
-            "title": "Nifty Bank Falls Nearly 200 Points on Wednesday; SBI Stock Price Edges Lower While Axis Bank Gains",
-            "source": "Kotak Neo",
-            "published": "Wed, 23 Dec 2026 05:16:01",
-            "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNeExHRVA3N01BQm5QX2kzY3I4OVpvMF9yZUZ4NTAxdmExTExYemUzTVFpcnRPTjNqakNKUmtQd1RTQmFCWkx5M0xzdUFuZl9QbjdIMzVPVHFZS1d2QkVvZVp0bVVuTkEtZU1XNHNVU3VGZDN5SDRVb0xzRlM1ZW5lUGQ1Rjd5eDZkZVB6MGZJV3BnTTJwTHQ3MXRoYm5DX0luSDRHbWdaM1ZXc3lfN0d5bk5sSXJpTWkwRGxXVUZadU1hU2p3TU90WElLUE43T3BU?oc=5",
-            "sentiment": "Neutral",
-            "score": -0.1,
-            "tags": [
-              "Major Change"
-            ]
-          }
-        ]
-      },
-      {
         "symbol": "M&M",
         "name": "Mahindra & Mahindra",
         "sector": "Auto",
@@ -838,6 +846,95 @@
             "sentiment": "Neutral",
             "score": 0.0,
             "tags": []
+          }
+        ]
+      },
+      {
+        "symbol": "AXISBANK",
+        "name": "Axis Bank",
+        "sector": "Banking",
+        "last_price": 1401.1,
+        "change_pct": 0.44,
+        "five_day_change_pct": -2.7,
+        "volume_ratio": 0.81,
+        "rsi_14": 48.97,
+        "sentiment": "Positive",
+        "score": 11.2,
+        "bulk_order": {
+          "status": "Neutral",
+          "summary": "No fresh bulk order / deal wins",
+          "highlights": []
+        },
+        "major_changes": {
+          "status": "Positive",
+          "summary": "Corporate/regulatory news leans positive (6 signals)",
+          "highlights": [
+            "Axis Bank Share Price - Live NSE: AXISBANK Stock Price & Chart",
+            "AXISBANK Share Price Today - Axis Bank on NSE/BSE",
+            "Axis Bank Q3 Results: Date, Dividend News, Earnings Call, Share Price History And More"
+          ]
+        },
+        "quarterly_results": {
+          "status": "Positive",
+          "summary": "Quarterly earnings cue leans positive (1 signal)",
+          "highlights": [
+            "Axis Bank Q3 Results: Date, Dividend News, Earnings Call, Share Price History And More"
+          ]
+        },
+        "headlines": [
+          {
+            "title": "[NSE Filing] Shareholders meeting",
+            "source": "NSE Filing",
+            "published": "23-Dec-2026 19:56:58",
+            "link": "https://nsearchives.nseindia.in/corporate/Swati_23122026195546_SEIntimation_Final_signed_2312.pdf",
+            "sentiment": "Neutral",
+            "score": 0.0,
+            "tags": []
+          },
+          {
+            "title": "Axis Bank Share Price - Live NSE: AXISBANK Stock Price & Chart",
+            "source": "Upstox",
+            "published": "Tue, 22 Dec 2026 19:29:23",
+            "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1sRHdudklyeHpNVkNfMmpDYkhZLVo3VXBVUjByU0JkekxYNUVNMFphV0R5Vi1vQUd1YVBRU3llVDRCLTcwSnRTMnktT2VvaTVHVWZkSXB6Ylh2cnRpU0J6Y2pJOUVPRDQ?oc=5",
+            "sentiment": "Neutral",
+            "score": 0.0,
+            "tags": [
+              "Major Change"
+            ]
+          },
+          {
+            "title": "AXISBANK Share Price Today - Axis Bank on NSE/BSE",
+            "source": "scanx.trade",
+            "published": "Wed, 23 Dec 2026 14:37:29",
+            "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBnVXUtc1U0cjFQWFcwTXdJeWFBU1JYMWI5dXBRdk1yclJ4b0diRE15WHNGV2FsWUVqUUZYZGpDMWZxYTloaW5oSmREX0Y5NWFkNW9Z?oc=5",
+            "sentiment": "Neutral",
+            "score": 0.0,
+            "tags": [
+              "Major Change"
+            ]
+          },
+          {
+            "title": "Axis Bank Q3 Results: Date, Dividend News, Earnings Call, Share Price History And More",
+            "source": "NDTV Profit",
+            "published": "Tue, 22 Dec 2026 09:49:11",
+            "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOSExOdy1HeElGY2VhVmI5LTRZYmg5YmJrZnY2RGE1X1hWVDZ6TEJmdWxQWkZqOHBwcTNIaGNQWVowc05JOXJlTmw5TGcxRnBzRmV1bXJJaFJDR2d5aWJBZG1mSnFVQTFDaGVYejJZTTdWQUZFNW1MZnBkR0E3eDdWdUN2MVJfUDBnNG1Pc2FNY0RoaUlzUS1jX08wQ0lPQ3Z6M2dmYlpjQXdQbHp4NTBtZEtjMHkweVVEdzJ0am9qX2RfYzE50gHMAUFVX3lxTE1mUkFoZ1A4bktyenZVQkNnUFRjTjd1Tld1bWR0dlFnT3ZnQnRseWZkbDhwMTNkVnVsVVRJNXBsSXUtclpWQjhUNnpjUnNoczBSZFdibGN3Yldpd3RqWmJyYnVPQU1wa2VFSlBsYlprbzV0WkRHbnFIVktTMDMyZ3JwZEZ5c1AyOG52eEk5ZUFkNEJkSVZMSm5kTkVhTFJpMmhBZHEzSGkzUEVDeXdFSWxpaGRaS0dlRXpiNXQ1bjBVdjJlVEpyMDdMZFZ1VA?oc=5",
+            "sentiment": "Positive",
+            "score": 1.2,
+            "tags": [
+              "Major Change",
+              "Quarterly Results"
+            ]
+          },
+          {
+            "title": "AXISBANK Outlook for the Week",
+            "source": "Equitypandit",
+            "published": "Fri, 18 Dec 2026 08:00:00",
+            "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1ORjhPMlNBMUI5OWJleXpwZlpHWXRHa0xaeXlnUWR5RElFOEhQOGZEZVpsU0V4dDlvUGxOc2dZbTVZX0tSM0tZaEVxMzl6Z2psSnRCQTNtTEJkSGNyQ1Znc0kzNXZUUXhtQVdJ?oc=5",
+            "sentiment": "Neutral",
+            "score": 0.0,
+            "tags": [
+              "Major Change"
+            ]
           }
         ]
       },
@@ -931,88 +1028,6 @@
             "score": 0.0,
             "tags": [
               "Major Change",
-              "Quarterly Results"
-            ]
-          }
-        ]
-      },
-      {
-        "symbol": "TATACONSUM",
-        "name": "Tata Consumer Products",
-        "sector": "FMCG",
-        "last_price": 1159.7,
-        "change_pct": 2.26,
-        "five_day_change_pct": 0.59,
-        "volume_ratio": 0.84,
-        "rsi_14": 57.66,
-        "sentiment": "Neutral",
-        "score": 9.5,
-        "bulk_order": {
-          "status": "Neutral",
-          "summary": "No fresh bulk order / deal wins",
-          "highlights": []
-        },
-        "major_changes": {
-          "status": "Neutral",
-          "summary": "No major management, M&A, or regulatory shock",
-          "highlights": []
-        },
-        "quarterly_results": {
-          "status": "Positive",
-          "summary": "Quarterly earnings cue leans positive (3 signals)",
-          "highlights": [
-            "Tata Consumer Q2FY27 Results: Net profit up 16.3% to ₹470 crore",
-            "Power Grid, Nestle, Tata Consumer Products Q3 Results Today — Earnings Estimates",
-            "Tata Consumer Products TATACONSUM Trading Window Closed Q3 FY27"
-          ]
-        },
-        "headlines": [
-          {
-            "title": "TATACONSUM Outlook for the Week",
-            "source": "Equitypandit",
-            "published": "Fri, 18 Dec 2026 08:00:00",
-            "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5jb25qMXVQQWpxRGZNUzhXNnRsN2o4V01LbnRYS2Ntdk9HeXQ1ZzJLNW1kMkI2am5RSlRkaHBuMHZEcmgzaUZOZHplV3J0Z1JCcnlHZF9XdHVUVXdMMGlHNzlLbFJ2dnJMV3ZRUnhn?oc=5",
-            "sentiment": "Neutral",
-            "score": 0.0,
-            "tags": []
-          },
-          {
-            "title": "Best Tata Group stocks to buy: Tata Power, Voltas, Tata Consumer Products; check price targets",
-            "source": "Livemint",
-            "published": "Thu, 17 Dec 2026 02:54:25",
-            "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOVkQwS25IR1NrTHZRRlp1Xzk2d0xzem9yandxRWFLUk1Ta1pRMVlwWlRSeEZhSXNVTlMySmpFTEowYTl1eTFWemF0NXRYSnU2QVVtT2NQNnQ3TzNwV18zSHc0U2lvWDlHUFBNaVRJLU5sRlRFbUNtM1dNZldIX3VxX1A2a2Zja1JtaGdPUXdrVVNtQnZzSjcxTEctaUw5cmgtY0lsMnFTSEhIUlNIT2RPcXFCaW1pNmFWR3VkNnhTd1A5M0VBRnk1bHVlZnhLSVdkcTNOZEZ4ZkJackZxZ25yNy1pSWhZeUJBdDlYV0ZnQ25Jd9IB9wFBVV95cUxNWU5BaG9IMmZtVGpQYzNBR3ZwbUFGeFNMb3NLM0JiX2lNX1pzd1VXNTdOVGwwSFV1ck8wVmdqZndVOEUzM1ZZdU5HZE5uQU9BcjNGNFJFajZBVGJvWWo0N291Z0VRYWtLNHAtclRLb0VGeHQ1bEczampQd1VIY3hhZW5fN1ZMajhpMjE5dFdkTnhjTkJuLUVtY1VGMXpXTXdGSDdUekNac29uRmJUd2hBSW9JM0otTHQ5V3N5ZXRzcnd5Y01pdHBRdXA5UG5wT0J4MXRSRkNNX1RSUWlfSmZSRnNwM1djc25KY0U2UlBQbTgydjlUbmNN?oc=5",
-            "sentiment": "Neutral",
-            "score": 0.0,
-            "tags": []
-          },
-          {
-            "title": "Tata Consumer Q2FY27 Results: Net profit up 16.3% to ₹470 crore",
-            "source": "scanx.trade",
-            "published": "Tue, 22 Dec 2026 08:13:31",
-            "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxObGRDYjdsMmdGV01nOVV0WndGNkFjek9jUVh2Q0wtdzlKUGx5ZlVPZ3dvUXBlWmZsbVZNZVF3dHJrWV9TNnNrM2dFdDRWZktsNzY4cnM3Y191SWxDS05tYlBTVlM2OHlOYkVIYVRYUUcyWVZCUHM4ekRRU2pBTzhRUkNsSG50ZGJwaGFzQ0tLaGpxS1k5bzFrQkp5VXRhNUxuN0J3aXNoVHFibTBPXzBRXzZ4eFE?oc=5",
-            "sentiment": "Positive",
-            "score": 3.02,
-            "tags": [
-              "Quarterly Results"
-            ]
-          },
-          {
-            "title": "Tata Consumer Products Ltd (TATACONSUM) Financials: Income Statement, Balance Sheet and Cash Flow",
-            "source": "TechGraph",
-            "published": "Sun, 20 Dec 2026 20:59:47",
-            "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9INEFCNWZIN05NcGN5NEM3UXNoRDZtNkdvVEk5V25PSU10ajBWNEdPOHJINWdxaXZxNTZsUVpZcFVOWXBvc3haYUFjNEhFYl83aHhtMHE2d1JoUHpDYmp6SlZXODBISm5aQUhJVVNYVkdER2s?oc=5",
-            "sentiment": "Neutral",
-            "score": 0.0,
-            "tags": []
-          },
-          {
-            "title": "Power Grid, Nestle, Tata Consumer Products Q3 Results Today — Earnings Estimates",
-            "source": "NDTV Profit",
-            "published": "Tue, 22 Dec 2026 08:08:33",
-            "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOZ05LWFVWTXZBWUs5QWVyeFVESVAzQUlYV1lseEZteFBmRE9zSmF1d004NThrSHhEZVhQbzV1Z1lfMmlDblJ3VG5WUnVtTHRKaFhiQmVfNHJYUlVXcXZKWGpZSzhFVDZSYThidi1BYnhoTnpyakxmdHpxamFUdFR1dkljRkNxdzRXV1FISVZHNlE5MlFSWEF6aklJbkdEVU5UR1pQLVRhc2xPQXNwdVBScGVuQTFBZlVfa0ZV0gHDAUFVX3lxTE5PaUZZcW8waE00SEE2VklGOWo0WnNvZlhCUC1qX3c4QlhJZ2ZJSXpaR1VKSEJRSG9qSV9ybTlpNGZXLTFDQ3hicllCQV9BS3FPcTZMZHE2QVR3NTJYUHp6SVFmVV92LTE4eHRNWE9KS1Y2d2Y0OUdPTUpKQzJycTNxcjNoUFNKeVhPU0x2OUFRTENnRzVUNTNDdmxiZVBUOTlUQnU2eEdlOVFJTzJMRTFGMWN6M2J6blZveWFsbHFCaVNJbw?oc=5",
-            "sentiment": "Neutral",
-            "score": 0.0,
-            "tags": [
               "Quarterly Results"
             ]
           }
@@ -1214,6 +1229,15 @@
         },
         "headlines": [
           {
+            "title": "SBI Life Insurance Share Price - Live NSE: SBILIFE Stock Price & Chart",
+            "source": "Upstox",
+            "published": "Wed, 23 Dec 2026 06:00:33",
+            "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBTTmROWmpjYkFySUlmSWdDcV9uT08td00tU21ISjVVQk04TVVPeFdLRWlJQVctS2MzeVdLeEV6UFFzNUlvMEk5MGVlVk1mLWVwQ3VsMHl5MkdzRGdJNmV3YldpR3JHd0pmSGgwLW1IRThEQQ?oc=5",
+            "sentiment": "Neutral",
+            "score": 0.0,
+            "tags": []
+          },
+          {
             "title": "SBI Life Insurance Company Ltd. Share Price Live Today",
             "source": "CNBC TV18",
             "published": "Fri, 18 Dec 2026 10:09:00",
@@ -1250,16 +1274,86 @@
             "sentiment": "Negative",
             "score": -1.4,
             "tags": []
+          }
+        ]
+      },
+      {
+        "symbol": "ETERNAL",
+        "name": "Eternal (Zomato)",
+        "sector": "Consumer Tech",
+        "last_price": 410.5,
+        "change_pct": 3.15,
+        "five_day_change_pct": 0.87,
+        "volume_ratio": 0.89,
+        "rsi_14": 64.89,
+        "sentiment": "Neutral",
+        "score": 8.7,
+        "bulk_order": {
+          "status": "Neutral",
+          "summary": "No fresh bulk order / deal wins",
+          "highlights": []
+        },
+        "major_changes": {
+          "status": "Neutral",
+          "summary": "Corporate/regulatory news leans neutral (1 signal)",
+          "highlights": [
+            "HDFC Bank, SBI, Eicher Motors, Eternal, Paytm: Emkay's Top Stock Picks For 2027 As It Sees 15% Nifty Upside | Check Full List"
+          ]
+        },
+        "quarterly_results": {
+          "status": "Positive",
+          "summary": "Quarterly earnings cue leans positive (2 signals)",
+          "highlights": [
+            "Eternal Share Price Analysis 2027: Q2 Results, Levels and Risks",
+            "TCS releases Q3 FY27 results schedule; third interim dividend issue in focus; check details"
+          ]
+        },
+        "headlines": [
+          {
+            "title": "[NSE Filing] General Updates",
+            "source": "NSE Filing",
+            "published": "23-Dec-2026 19:51:09",
+            "link": "https://nsearchives.nseindia.in/corporate/ZOMATO_23122026194940_signedsgdisc.pdf",
+            "sentiment": "Neutral",
+            "score": 0.0,
+            "tags": []
           },
           {
-            "title": "SBI Life Q2FY27 Results: Net profit up 11% YoY to ₹549 crore, misses estimates",
-            "source": "scanx.trade",
-            "published": "Tue, 22 Dec 2026 01:58:44",
-            "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNak5UV3g5aTczT2RWNGZpbDQ0dWE1cjVtWF9faVozNldwTDlyZmlzZ1VVdmIyQUhKcnRsa0o1dkl4N3A0ekJ5TDgzWjFlX25hbDRwOW5SWDBjOGpsVUNIajlqYmRNM0dQM0ZKRl9zZnlSZ2pQY0hINzlzQXl2cE9ESW9ReGFSYzlwLXcycUxaaU5EaEFzSEY3U09YdFRnRFIxTFNtWjZxMGtQVzhEaUQzaw?oc=5",
-            "sentiment": "Negative",
-            "score": -0.95,
+            "title": "Stock Market Highlights: Sensex settles 134 pts higher post CAS; Nifty above 25,500; Eternal, HUL rise up to 3%",
+            "source": "ET Stocks",
+            "published": "Wed, 23 Dec 2026 07:05:14",
+            "link": "https://economictimes.indiatimes.com/markets/stocks/live-blog/bse-sensex-today-nifty50-stock-market-live-updates-gift-nifty-nse-bse-share-price-23-december-2026/liveblog/136966536.cms",
+            "sentiment": "Neutral",
+            "score": 0.0,
+            "tags": []
+          },
+          {
+            "title": "Eternal Limited Market Cap – NSE:ETERNAL",
+            "source": "TradingView",
+            "published": "Tue, 22 Dec 2026 20:53:17",
+            "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE00MHBOdkVPRjFZYTBOakt5amhMZmN4cENBMEFVR3FTWWFHWFV6enlCQmVtTWtMbFBrY3RhNkZWRHY1QmpqbEI5ODlYLUpWc0gzT0o5aTk4OVgzSGRjcXZuY0lkWnA4T255X21jNlZ1VnlNeEg1SGNkOGtR?oc=5",
+            "sentiment": "Neutral",
+            "score": 0.0,
+            "tags": []
+          },
+          {
+            "title": "Stock Radar: Eternal stock hits fresh record high in December 2026; will the rally continue?",
+            "source": "The Economic Times",
+            "published": "Wed, 16 Dec 2026 23:30:00",
+            "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQUjRfaGNhUUFDN3luN1hUOGNDaGZiV1owMjNuY242QUtsdUF1bGVUVHZfZW54QmpERk92ckVMVV85Q3dwVW9XUVc0TmFMb1BIVkl0N05RYWx0RGd3SGJSSV9tZGg3dEtDQXUwZXNCYngyTFNZbHlKWmY1c1dlazB3UW5LLU4xcUVIZ3dta1NGOUc0T1QzWjREckVaamxWUGl4OVVtejIzcEtXeFhqbTA3cVF4OGNOa2FJVFoxTFRsUl9adjMzWlRHUnV5RkJMTnoyRjRoa1VwNk9YTk9CallQc1cwbTUtWVpwVzhsb2x5b1JTS09jcXfSAfsBQVVfeXFMT3N0V0FoQkc0WFBWYkIwekJxS3R5YjA1MVlpQWQxVkZ3SVoyc2ctMUY5OEh5LXp6ZFcwNVNnOWk4YmlILXBwdmxHZE9XRUI3LUZTNkJJV2ZRSTdLMzF0Tk5hc3k1anZnbVRTNldfZWRTb2JFVk1TLUV6NE9qZlFMLXAwM2IxV2NURkFMYlhwcVZySnUtWEVsYWs4aEVXaGdRcUkyNU5wNnFhdXFzOHIwd3NmZ1dhczk2U0NPWkFncU55aUJWUExtWERYaXU1SkplTGFNakVWUmpZZXB2R1M4WE5KeG11YTdQdmkxV1g1YUJNdmZMVTl0MXZna0k?oc=5",
+            "sentiment": "Positive",
+            "score": 3.4,
+            "tags": []
+          },
+          {
+            "title": "HDFC Bank, SBI, Eicher Motors, Eternal, Paytm: Emkay's Top Stock Picks For 2027 As It Sees 15% Nifty Upside | Check Full List",
+            "source": "NDTV Profit",
+            "published": "Wed, 23 Dec 2026 01:40:07",
+            "link": "https://news.google.com/rss/articles/CBMinwJBVV95cUxNMnY1T204bTNXRkZwRUdPcGZZR19iZ21uM293dmVKVmZLRkxoYjFBem9ySW5YQzFFMmxydFAxUGp4T2RkamFDYmtEYVhGN1VXMks5VUxaQWVjYVR6RlJBc01tc2twZEk1Z3hGazRXZ1hsZDlBN2RCcE5GNGJIN3BsazdCbEVfanFEdzFhYlNUbFpIMVYyZlZ2RElqQWY1V2pPaXJfYmliT1NaSkxKbU5lWWQ2c1JqWHd4MDRfa01CSHpNUzllVktlSE1fWGgteUNYT2pZZjBkdnctbUpqUGtJZkFmRUF4aHY3X2tzZFBiczVzUERNd01JWlZMRklRUDdDRTNFN0JlckJWdnZOSkRvUWd0aWJmVDRiNXhTX1Q1NNIBpwJBVV95cUxONVgwT09MREY5UXIzSlFuY2wwZ2l1am1XM3Z3WUVUaG5vTzZFVDh5RUlMbVJBajV4QmwwVS1GREE2N1liUTZwb1ZLN3N1Zl81SlN5clFfRFluSllHRXVwRHQyRld6ZW1sVHQ1eU43VDVhSzJCWlcwMmVUSnF0R0ZNazhuZ01LR1hvYndmY2ZtdllZdkVMSjROU1dyeWdjaUNGOHozUGVwSEJKUVhFTTJ0TmtPNDFvVjRjN3JsWVYzWmhDbTdXQWE0UmdRM2ZKTHBxVXZ6U3pWdGNraXBlN0RudzkwbWdfVHJZNUpPT2Jtc1VMUVBZZDZMeUM4STlkdjFpRWxlLVdnQU0wLXBfRmw2R2tKMUJtWjlkOE93eWVqVGRYM2JlWVJV?oc=5",
+            "sentiment": "Neutral",
+            "score": 0.0,
             "tags": [
-              "Quarterly Results"
+              "Major Change"
             ]
           }
         ]
@@ -1360,166 +1454,6 @@
         ]
       },
       {
-        "symbol": "BHARTIARTL",
-        "name": "Bharti Airtel",
-        "sector": "Telecom",
-        "last_price": 1990.0,
-        "change_pct": 0.0,
-        "five_day_change_pct": -1.52,
-        "volume_ratio": 0.85,
-        "rsi_14": 41.0,
-        "sentiment": "Neutral",
-        "score": 7.5,
-        "bulk_order": {
-          "status": "Neutral",
-          "summary": "No fresh bulk order / deal wins",
-          "highlights": []
-        },
-        "major_changes": {
-          "status": "Positive",
-          "summary": "Corporate/regulatory news leans positive (1 signal)",
-          "highlights": [
-            "Bharti Airtel Launches Virtual IPTV Service Without Set-Top Box; Shares Fall 2.43%"
-          ]
-        },
-        "quarterly_results": {
-          "status": "Neutral",
-          "summary": "No fresh quarterly earnings surprise cue",
-          "highlights": []
-        },
-        "headlines": [
-          {
-            "title": "BHARTIARTL Share Price Today - Bharti Airtel on NSE/BSE",
-            "source": "scanx.trade",
-            "published": "Tue, 22 Dec 2026 17:43:33",
-            "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1NenFfV0tfelcwTUZ5SVFva2hGZUdqekowbmVqMXpIQnFRVkgwakU4MlpTUHNSVzU0Z2dXQzRpNW1zVl9pVndxWFVSRzhKTnhPWnVqa09hbUk?oc=5",
-            "sentiment": "Neutral",
-            "score": 0.0,
-            "tags": []
-          },
-          {
-            "title": "Bharti Airtel Ltd – Share Price, Fundamentals & Ratios",
-            "source": "Multibagg AI",
-            "published": "Fri, 18 Dec 2026 06:33:17",
-            "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBZOWk5eVh2WjB4anVMbFRuVGptejV4azRZSmtQcExrUF8xX0dsenhhN1hpLXBWWV91YnRPQjVLMFAzaDhQSW9yMHJtcGlEcTI5OUxvaHFmZ3NMcl94WGFEZHVpdWRKMkprSU5n?oc=5",
-            "sentiment": "Neutral",
-            "score": 0.0,
-            "tags": []
-          },
-          {
-            "title": "Bharti Airtel Limited (BHARTIARTL.NS) stock price, news, quote and history",
-            "source": "Yahoo Finance UK",
-            "published": "Fri, 18 Dec 2026 10:09:21",
-            "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5OWFBIR0tIelhWTmI5OFlTS0NfOWpDdklXLTdvNVM1djZSLXNsSWVfUmRweXBBNVEwcTJPRm1XQW42emhYRkVDbllpUXU2ZXFKQm5sR3dfbFg3Z1Z0MWc?oc=5",
-            "sentiment": "Neutral",
-            "score": 0.0,
-            "tags": []
-          },
-          {
-            "title": "BHARTIARTL Outlook for the Week",
-            "source": "Equitypandit",
-            "published": "Fri, 18 Dec 2026 08:00:00",
-            "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1jV1Qybmo1cmthSkpDU2xKUXk2alM0RVE4QzhLNzkxZFRMc2g4NUF4VWhZVW1yUEJrNFZvZkx2NUFRU1pIOXh2ZENxYjlWSmc0UjdPT1ViRFBBdmRCWU02TkhwY3V1bGVuR0RBZ3JR?oc=5",
-            "sentiment": "Neutral",
-            "score": 0.0,
-            "tags": []
-          },
-          {
-            "title": "Bharti Airtel rises Thursday, outperforms market",
-            "source": "MarketWatch",
-            "published": "Thu, 17 Dec 2026 10:33:00",
-            "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQUEkwYTNTT21reUEtQVJnQXptQ1V4UlJZQnZpcUNXTkJIa2NSMzJmdWFOZU8zbFIwbG9CLVQ1U0NGek43QmhnaFRCOTY3V2V0NnFiNVRHaWMzNkx2TTVvZmhnenVFMnJmckhaZWVBMk5HQld5WU94ZzlpaTltSEJTd0d5WUpxTEVOT0FnUnA0WVlfakxwQlF3MktxUHVqQ3BiUmU4NmQ3R2hLSTJoWGZCQWdya0N3XzEzLVVuSFJSS1d3LXc?oc=5",
-            "sentiment": "Positive",
-            "score": 3.1,
-            "tags": []
-          }
-        ]
-      },
-      {
-        "symbol": "ETERNAL",
-        "name": "Eternal (Zomato)",
-        "sector": "Consumer Tech",
-        "last_price": 410.5,
-        "change_pct": 3.15,
-        "five_day_change_pct": 0.87,
-        "volume_ratio": 0.89,
-        "rsi_14": 64.89,
-        "sentiment": "Neutral",
-        "score": 7.5,
-        "bulk_order": {
-          "status": "Neutral",
-          "summary": "No fresh bulk order / deal wins",
-          "highlights": []
-        },
-        "major_changes": {
-          "status": "Neutral",
-          "summary": "Corporate/regulatory news leans neutral (2 signals)",
-          "highlights": [
-            "Eternal AGM voting results: financials adopted, Bikhchandani reappointed",
-            "HDFC Bank, SBI, Eicher Motors, Eternal, Paytm: Emkay's Top Stock Picks For 2027 As It Sees 15% Nifty Upside | Check Full List"
-          ]
-        },
-        "quarterly_results": {
-          "status": "Neutral",
-          "summary": "Quarterly earnings cue leans neutral (3 signals)",
-          "highlights": [
-            "Eternal AGM voting results: financials adopted, Bikhchandani reappointed",
-            "Eternal Share Price Analysis 2027: Q2 Results, Levels and Risks",
-            "TCS releases Q3 FY27 results schedule; third interim dividend issue in focus; check details"
-          ]
-        },
-        "headlines": [
-          {
-            "title": "[NSE Filing] General Updates",
-            "source": "NSE Filing",
-            "published": "23-Dec-2026 19:51:09",
-            "link": "https://nsearchives.nseindia.in/corporate/ZOMATO_23122026194940_signedsgdisc.pdf",
-            "sentiment": "Neutral",
-            "score": 0.0,
-            "tags": []
-          },
-          {
-            "title": "Stock Market Highlights: Sensex settles 134 pts higher post CAS; Nifty above 25,500; Eternal, HUL rise up to 3%",
-            "source": "ET Stocks",
-            "published": "Wed, 23 Dec 2026 07:05:14",
-            "link": "https://economictimes.indiatimes.com/markets/stocks/live-blog/bse-sensex-today-nifty50-stock-market-live-updates-gift-nifty-nse-bse-share-price-23-december-2026/liveblog/136966536.cms",
-            "sentiment": "Neutral",
-            "score": 0.0,
-            "tags": []
-          },
-          {
-            "title": "Eternal AGM voting results: financials adopted, Bikhchandani reappointed",
-            "source": "scanx.trade",
-            "published": "Tue, 22 Dec 2026 11:02:58",
-            "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQTk1UWEZnTzhUNWlNTllScTZjQjZIQzRYbDRWWElXVUczWElBc2g0dkpSU3RFRU9UTWt2UHA1VFR1emxpN1dZSG5LbHNQY0dWMlVfTDdvRXAycE1XWWNkZ29vMDhoX0drZDR4Sm5hZXRvUEZLUEQ3NnJMVWUtRGpjUl9GUThFRUJtaXk0OC1VZkV3ZDd5ZV9wTHhhQ1NoNERiamF3LVUwcG5Rel8ycU5KdTJPNEZDb2Q5S2NKTldtZzE?oc=5",
-            "sentiment": "Neutral",
-            "score": 0.0,
-            "tags": [
-              "Major Change",
-              "Quarterly Results"
-            ]
-          },
-          {
-            "title": "Eternal Limited Market Cap – NSE:ETERNAL",
-            "source": "TradingView",
-            "published": "Tue, 22 Dec 2026 20:53:17",
-            "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE00MHBOdkVPRjFZYTBOakt5amhMZmN4cENBMEFVR3FTWWFHWFV6enlCQmVtTWtMbFBrY3RhNkZWRHY1QmpqbEI5ODlYLUpWc0gzT0o5aTk4OVgzSGRjcXZuY0lkWnA4T255X21jNlZ1VnlNeEg1SGNkOGtR?oc=5",
-            "sentiment": "Neutral",
-            "score": 0.0,
-            "tags": []
-          },
-          {
-            "title": "Stock Radar: Eternal stock hits fresh record high in December 2026; will the rally continue?",
-            "source": "The Economic Times",
-            "published": "Wed, 16 Dec 2026 23:30:00",
-            "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQUjRfaGNhUUFDN3luN1hUOGNDaGZiV1owMjNuY242QUtsdUF1bGVUVHZfZW54QmpERk92ckVMVV85Q3dwVW9XUVc0TmFMb1BIVkl0N05RYWx0RGd3SGJSSV9tZGg3dEtDQXUwZXNCYngyTFNZbHlKWmY1c1dlazB3UW5LLU4xcUVIZ3dta1NGOUc0T1QzWjREckVaamxWUGl4OVVtejIzcEtXeFhqbTA3cVF4OGNOa2FJVFoxTFRsUl9adjMzWlRHUnV5RkJMTnoyRjRoa1VwNk9YTk9CallQc1cwbTUtWVpwVzhsb2x5b1JTS09jcXfSAfsBQVVfeXFMT3N0V0FoQkc0WFBWYkIwekJxS3R5YjA1MVlpQWQxVkZ3SVoyc2ctMUY5OEh5LXp6ZFcwNVNnOWk4YmlILXBwdmxHZE9XRUI3LUZTNkJJV2ZRSTdLMzF0Tk5hc3k1anZnbVRTNldfZWRTb2JFVk1TLUV6NE9qZlFMLXAwM2IxV2NURkFMYlhwcVZySnUtWEVsYWs4aEVXaGdRcUkyNU5wNnFhdXFzOHIwd3NmZ1dhczk2U0NPWkFncU55aUJWUExtWERYaXU1SkplTGFNakVWUmpZZXB2R1M4WE5KeG11YTdQdmkxV1g1YUJNdmZMVTl0MXZna0k?oc=5",
-            "sentiment": "Positive",
-            "score": 3.4,
-            "tags": []
-          }
-        ]
-      },
-      {
         "symbol": "TCS",
         "name": "Tata Consultancy Services",
         "sector": "IT",
@@ -1546,7 +1480,7 @@
           "highlights": [
             "TCS Q3 results, dividend announcement date and time: Quarterly earnings schedule declared in exchange filing",
             "TCS Q3 Results: Date, Dividend News, Earnings Call, Share Price History And More",
-            "TCS announces record date for 3rd interim dividend; Q3 results scheduled for January 12"
+            "Infosys Share Price, TCS Share Price Rise as Nifty IT Gains After Accenture Results; HAL Share Price Under Pressure"
           ]
         },
         "headlines": [
@@ -1591,12 +1525,12 @@
             ]
           },
           {
-            "title": "TCS announces record date for 3rd interim dividend; Q3 results scheduled for January 12",
-            "source": "The Economic Times",
-            "published": "Wed, 23 Dec 2026 11:55:48",
-            "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQX0N5b2pHOTdLdEVjbHhMaDRsbTJoaEZGM2k2eTgyVDljbnR0X09VV3V6anNXU3VidjN4NEVUb3F0N0l6VkNoSTFFNEo2ZUk3MVBvYUpDX1pUU0x0TzdNN0NDUThKNkI2YWZ1WllkSnJSalBNYVNiNzhZenNIbkRnbzRzSWNVZmJieUo3b0p5MFJxaWpuOFVveDd6N2xBQzhFR3dpRGhZb192c2xlMWswQ0FOdFI3clVLU3FTb2pIcXRLLThpUTIwUzk4X3FMcHVxR3Z1Z1V1MUs0OGN1SDFVSlhJM1JPTVJkU2M5RFQwRnI0Z9IB9wFBVV95cUxOMFR1eWZZYjNaMXpGbGI2d0Z3RldaM2NKbDBsODY5Tk1CQXFZMUpLVVI0RjY2cEhoVTU0NUJjamR1cTdvU1JjM24yMzk2VEQ0WU4xR0x5TWpiYjZtd1dtc1RSdmtWaWpPaXRzX2lvS2ZWUlpFN2xLWnpkWFNvRGtycmtTNXJLOUFUZjV1UXdJRktTZWctOVRMOTdqT3R2NVV4MkRLR1V4NWJjYXYzNFliNnE3RnFndnljVFVYREp4SXdZaGMtZ0xqVWFuVEdUeG5RM2ZvV09rcmZLZUk1NnpHRnRNTGc2NHBXQW9kS21mbDFZWE5GLWlZ?oc=5",
+            "title": "Infosys Share Price, TCS Share Price Rise as Nifty IT Gains After Accenture Results; HAL Share Price Under Pressure",
+            "source": "Kotak Neo",
+            "published": "Fri, 18 Dec 2026 06:51:20",
+            "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPVng3S1BpbWY4VHBiOHVkZGZ3eFV4ZUk2bWVHT3NvZFVPc2tlTXM5aURhdllheW9BN1F0VEViZXpCQkFUMU9acllUMHNWOUk3V3pGU2hJdUIwbUJpWmNINlN5cVVNMTBVZ2MycUV6WHk0cktRNXZZbnowR25mZmVHN1RJTUQ5czBnSlF3eEE4di1fSm42c1ZQSzZVbWhaODlPekQ5ZGo3WmZjMkU5UVZQRHUxcDFRZTI3bExKNk5GenNJUFVESU05Z0tHMk44SEtJUGZYUEVtTlNBZktIVnhBNjVXUGxEUQ?oc=5",
             "sentiment": "Positive",
-            "score": 1.2,
+            "score": 1.3,
             "tags": [
               "Quarterly Results"
             ]
@@ -1695,85 +1629,6 @@
         ]
       },
       {
-        "symbol": "HCLTECH",
-        "name": "HCL Technologies",
-        "sector": "IT",
-        "last_price": 1425.0,
-        "change_pct": -1.25,
-        "five_day_change_pct": -2.53,
-        "volume_ratio": 0.35,
-        "rsi_14": 46.27,
-        "sentiment": "Neutral",
-        "score": 6.5,
-        "bulk_order": {
-          "status": "Neutral",
-          "summary": "No fresh bulk order / deal wins",
-          "highlights": []
-        },
-        "major_changes": {
-          "status": "Neutral",
-          "summary": "No major management, M&A, or regulatory shock",
-          "highlights": []
-        },
-        "quarterly_results": {
-          "status": "Positive",
-          "summary": "Quarterly earnings cue leans positive (2 signals)",
-          "highlights": [
-            "HCLTech Q3 Results: Date, Dividend News, Earnings Call, Share Price History And More",
-            "HCL Tech Q3 results, dividend 2026 announcement news: Check earnings schedule, share price history, yield for IT major"
-          ]
-        },
-        "headlines": [
-          {
-            "title": "HCLTech Q3 Results: Date, Dividend News, Earnings Call, Share Price History And More",
-            "source": "NDTV Profit",
-            "published": "Mon, 21 Dec 2026 13:50:34",
-            "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQVGFaWGFNcEVCb1h6MTZsWFBZOVp5UVI0Uzk2VU9kUVZJdTEyTm54Vk1HSnZ4Zk1oVEdXUEZuUWtFb3o4dFNlMndzVjVReXBNdW5ZaVNhVFhqaWhMSE5USE00cEQ4Q0ZoMERFUlg1b3dwZmZ4MEJodjI5N09ZNTJ3aXJOaW05Q2xYT0xZb3NMVDBud3hZWjVfTy1vQ1Y0alo5UnRkdF9hQWZFNTRzeDFKOWtOQmxCcGh0NHBMaHNOZE9VQdIBygFBVV95cUxPLVU0VHdsMkFsdnVJSUIwY1lDX3lBd2FOTkczbzBHR0VXOHhmbnRzc1NJaDlsVFlhbUdBTUtKSWlRbEFTVE5Cd1c0bWhFS0lJdEZlbWRvTGhhbWlpclpoZWNZQ04weFgxdVU3UmQtVmlyaXhUb015ZVN5M0w0VGNLV0tET2ZBNDM0X19XTDNtMU1pazc3bC1iQWNCM0duT2Q4Y0FmaHJsN0EyOERPNFU5ZnVON2NwLXgybV91RU9HZ29zQ0w3NUtrVzRB?oc=5",
-            "sentiment": "Positive",
-            "score": 1.2,
-            "tags": [
-              "Quarterly Results"
-            ]
-          },
-          {
-            "title": "HCL Technologies Share Price - Live NSE: HCLTECH Stock Price & Chart",
-            "source": "Upstox",
-            "published": "Tue, 22 Dec 2026 22:11:33",
-            "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5VakFpRExUYldXMkNsOENVSHQ2NUIyNDhRZklKbjVtZGJBMzFsSXpfRGJyVzdQWkxCb0oyYnZIMTRBblBmZl9WRmlRVTZ3Qm8tR1dJS21pQkl6WGpWOWJ0dllEMVpKZEJTaE8w?oc=5",
-            "sentiment": "Neutral",
-            "score": 0.0,
-            "tags": []
-          },
-          {
-            "title": "HCLTECH Outlook for the Week",
-            "source": "Equitypandit",
-            "published": "Fri, 18 Dec 2026 08:00:00",
-            "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFA1NkNDR1BNZnVSWHRjdnVUMTl2R1pwRHVKeVZuYTluZmh5WjJiYWZuamdCNVVuVkZLNEx3MWZ1OGV4aERDU0dsOWFESFg2QmlEZkFvWWVoX1ZkZnpUYkRSNW0yampBWlFoV1E?oc=5",
-            "sentiment": "Neutral",
-            "score": 0.0,
-            "tags": []
-          },
-          {
-            "title": "HCL Technologies Dividend: Check Dividend History, Record, Ex-Dividend & Announcement Date",
-            "source": "Kotak Neo",
-            "published": "Fri, 18 Dec 2026 13:23:17",
-            "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9UbGZGNG5SVkpuR1BSaFlmUE9ia3FrdUZJckVfWUhoZ2J1RnFLTm8yX1YxRGM4ZGhzNFhZN3Z5LVk0cU9QTi1yLWo5MFh0T1NTczZ3amlPMHg5NTFqZ25raUJoTnhfV0puZTJnak1xQ2JDTE1LX2NtTzBzQQ?oc=5",
-            "sentiment": "Positive",
-            "score": 1.2,
-            "tags": []
-          },
-          {
-            "title": "HCL Technologies Files BRSR, Schedules 34th AGM on August 12, 2026",
-            "source": "scanx.trade",
-            "published": "Tue, 22 Dec 2026 08:52:16",
-            "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOYXF3bU1DSTNNMlR6VEk5TDIyNVdHYUhxVndQRVNBVVB2ZTBWT3k3bmNKZGQtbVRBOGVKRXdWTWF2aDJRNzZ4R3R2czJaSlZFWU5oMHBOQi13MGJMOVFOWU9rMXk2ZmJISXk3bFJ5bENRamN4WXU5MUlXNTFVMG51cnQxVFRNNEJrNGI2VjNuVkRiazU4V0xTdENfdjk4M1BQRDFnX0NUMmpaS00tWng3SGVrRFZXdktGcXNDYzlWN2tqRnh2X1pxSVhXV0c5X3Y4VUtnbk9DTmY4aWpT?oc=5",
-            "sentiment": "Neutral",
-            "score": 0.0,
-            "tags": []
-          }
-        ]
-      },
-      {
         "symbol": "KOTAKBANK",
         "name": "Kotak Mahindra Bank",
         "sector": "Banking",
@@ -1795,7 +1650,7 @@
           "highlights": [
             "Kotak Mahindra Bank Gets RBI Approval to Acquire Up to 9.99% Stake in IndusInd Bank Within One Year",
             "Kotak Mahindra Bank Share Price, Stock Price Today - NSE/BSE Live",
-            "Kotak Mahindra Bank slides Tuesday, underperforms competitors"
+            "KOTAKBANK Outlook for the Week"
           ]
         },
         "quarterly_results": {
@@ -1827,6 +1682,17 @@
             ]
           },
           {
+            "title": "KOTAKBANK Outlook for the Week",
+            "source": "Equitypandit",
+            "published": "Fri, 18 Dec 2026 08:00:00",
+            "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBZM1RlazR5b0JEdnBIWTVRQUZtZ2ZnM0t4anJ5MzZLWWctQVJTbEEtSGh2Z0tBWUFMcE5SWjZGYkN2Z040VzMtZGxleUh0OHhKa3VmZXJ2NW9oTzJGWGt3Y2VYd0Nodl9hSlRGMw?oc=5",
+            "sentiment": "Neutral",
+            "score": 0.0,
+            "tags": [
+              "Major Change"
+            ]
+          },
+          {
             "title": "Kotak Mahindra Bank slides Tuesday, underperforms competitors",
             "source": "MarketWatch",
             "published": "Tue, 22 Dec 2026 10:30:00",
@@ -1845,17 +1711,6 @@
             "sentiment": "Neutral",
             "score": 0.0,
             "tags": []
-          },
-          {
-            "title": "Kotak Mahindra Bank Gets RBI Nod for 9.99% IndusInd Stake",
-            "source": "Elets BFSI",
-            "published": "Sat, 19 Dec 2026 11:13:22",
-            "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1uajdUcFBHOUg5N2poazZfSDdRTmliQTFNcmZkVnVQand4SENDNjhmTEZRV2hxd0s2cjhYZ2xHdmxfVnJqWjVoUW9BeUpzblhEbGwzR2FEdWkxQi13NzVfTEZoWEl5Z2xQbm51eDZKd25Idw?oc=5",
-            "sentiment": "Neutral",
-            "score": 0.0,
-            "tags": [
-              "Major Change"
-            ]
           }
         ]
       },
@@ -1952,6 +1807,89 @@
         ]
       },
       {
+        "symbol": "HCLTECH",
+        "name": "HCL Technologies",
+        "sector": "IT",
+        "last_price": 1425.0,
+        "change_pct": -1.25,
+        "five_day_change_pct": -2.53,
+        "volume_ratio": 0.35,
+        "rsi_14": 46.27,
+        "sentiment": "Neutral",
+        "score": 6.0,
+        "bulk_order": {
+          "status": "Neutral",
+          "summary": "Bulk/order flow leans neutral (1 signal)",
+          "highlights": [
+            "HCL Tech Shares in Focus After Swedish Commercial Vehicle Manufacturer Expands Its Long-Standing Partnership"
+          ]
+        },
+        "major_changes": {
+          "status": "Neutral",
+          "summary": "No major management, M&A, or regulatory shock",
+          "highlights": []
+        },
+        "quarterly_results": {
+          "status": "Positive",
+          "summary": "Quarterly earnings cue leans positive (2 signals)",
+          "highlights": [
+            "HCLTech Q3 Results: Date, Dividend News, Earnings Call, Share Price History And More",
+            "HCL Tech Q3 results, dividend 2026 announcement news: Check earnings schedule, share price history, yield for IT major"
+          ]
+        },
+        "headlines": [
+          {
+            "title": "HCLTech Q3 Results: Date, Dividend News, Earnings Call, Share Price History And More",
+            "source": "NDTV Profit",
+            "published": "Mon, 21 Dec 2026 13:50:34",
+            "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQVGFaWGFNcEVCb1h6MTZsWFBZOVp5UVI0Uzk2VU9kUVZJdTEyTm54Vk1HSnZ4Zk1oVEdXUEZuUWtFb3o4dFNlMndzVjVReXBNdW5ZaVNhVFhqaWhMSE5USE00cEQ4Q0ZoMERFUlg1b3dwZmZ4MEJodjI5N09ZNTJ3aXJOaW05Q2xYT0xZb3NMVDBud3hZWjVfTy1vQ1Y0alo5UnRkdF9hQWZFNTRzeDFKOWtOQmxCcGh0NHBMaHNOZE9VQdIBygFBVV95cUxPLVU0VHdsMkFsdnVJSUIwY1lDX3lBd2FOTkczbzBHR0VXOHhmbnRzc1NJaDlsVFlhbUdBTUtKSWlRbEFTVE5Cd1c0bWhFS0lJdEZlbWRvTGhhbWlpclpoZWNZQ04weFgxdVU3UmQtVmlyaXhUb015ZVN5M0w0VGNLV0tET2ZBNDM0X19XTDNtMU1pazc3bC1iQWNCM0duT2Q4Y0FmaHJsN0EyOERPNFU5ZnVON2NwLXgybV91RU9HZ29zQ0w3NUtrVzRB?oc=5",
+            "sentiment": "Positive",
+            "score": 1.2,
+            "tags": [
+              "Quarterly Results"
+            ]
+          },
+          {
+            "title": "HCL Technologies Share Price - Live NSE: HCLTECH Stock Price & Chart",
+            "source": "Upstox",
+            "published": "Tue, 22 Dec 2026 22:11:33",
+            "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5VakFpRExUYldXMkNsOENVSHQ2NUIyNDhRZklKbjVtZGJBMzFsSXpfRGJyVzdQWkxCb0oyYnZIMTRBblBmZl9WRmlRVTZ3Qm8tR1dJS21pQkl6WGpWOWJ0dllEMVpKZEJTaE8w?oc=5",
+            "sentiment": "Neutral",
+            "score": 0.0,
+            "tags": []
+          },
+          {
+            "title": "HCLTECH Outlook for the Week",
+            "source": "Equitypandit",
+            "published": "Fri, 18 Dec 2026 08:00:00",
+            "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFA1NkNDR1BNZnVSWHRjdnVUMTl2R1pwRHVKeVZuYTluZmh5WjJiYWZuamdCNVVuVkZLNEx3MWZ1OGV4aERDU0dsOWFESFg2QmlEZkFvWWVoX1ZkZnpUYkRSNW0yampBWlFoV1E?oc=5",
+            "sentiment": "Neutral",
+            "score": 0.0,
+            "tags": []
+          },
+          {
+            "title": "HCL Tech Shares in Focus After Swedish Commercial Vehicle Manufacturer Expands Its Long-Standing Partnership",
+            "source": "Kotak Neo",
+            "published": "Tue, 22 Dec 2026 05:54:52",
+            "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNNWZmOFF1YWZWb3FKRHBlSjFjV3dCYm9jakxTZl9rRXZhOG9DYUEydVdtQnVySENkbEdZYjZUbGJfeEoxcVEzZEdPTWV4RmQ1ekFFWGNsZGtIM0dqOHZwVk5TTGxZRTM3RVA0dUFlYWVnLVFhWU5XRUVHek94dlNWdF9vTHFUbXNyak5SYWJaMDg3dk84SHVRTHpVVVo5UmFGMzlsYUtnVFRlQ1pqZ0pyMUlYQ1BpTTBLYUNENXpyVG1JZGhkNW05VjFKTmtiZXFFOTQwV3BlbXMtTzY5TDRN?oc=5",
+            "sentiment": "Neutral",
+            "score": 0.0,
+            "tags": [
+              "Bulk/Order"
+            ]
+          },
+          {
+            "title": "HCL Technologies Files BRSR, Schedules 34th AGM on August 12, 2026",
+            "source": "scanx.trade",
+            "published": "Tue, 22 Dec 2026 08:52:16",
+            "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOYXF3bU1DSTNNMlR6VEk5TDIyNVdHYUhxVndQRVNBVVB2ZTBWT3k3bmNKZGQtbVRBOGVKRXdWTWF2aDJRNzZ4R3R2czJaSlZFWU5oMHBOQi13MGJMOVFOWU9rMXk2ZmJISXk3bFJ5bENRamN4WXU5MUlXNTFVMG51cnQxVFRNNEJrNGI2VjNuVkRiazU4V0xTdENfdjk4M1BQRDFnX0NUMmpaS00tWng3SGVrRFZXdktGcXNDYzlWN2tqRnh2X1pxSVhXV0c5X3Y4VUtnbk9DTmY4aWpT?oc=5",
+            "sentiment": "Neutral",
+            "score": 0.0,
+            "tags": []
+          }
+        ]
+      },
+      {
         "symbol": "NESTLEIND",
         "name": "Nestle India",
         "sector": "FMCG",
@@ -2029,99 +1967,6 @@
             "score": 1.2,
             "tags": [
               "Quarterly Results"
-            ]
-          }
-        ]
-      },
-      {
-        "symbol": "BAJAJ-AUTO",
-        "name": "Bajaj Auto",
-        "sector": "Auto",
-        "last_price": 10350.0,
-        "change_pct": -0.09,
-        "five_day_change_pct": -1.24,
-        "volume_ratio": 0.63,
-        "rsi_14": 45.89,
-        "sentiment": "Neutral",
-        "score": -4.9,
-        "bulk_order": {
-          "status": "Neutral",
-          "summary": "No fresh bulk order / deal wins",
-          "highlights": []
-        },
-        "major_changes": {
-          "status": "Negative",
-          "summary": "Corporate/regulatory news leans negative (4 signals)",
-          "highlights": [
-            "Weekly Recap: Bajaj Auto gets tax demand and UBS sees 30% volume ABS exposure",
-            "Kotak downgrades TVS Motor, retains 'Sell' on Hero MotoCorp, Bajaj Auto despite raising FY27...",
-            "Bajaj Auto Ltd. Upgraded to Buy on Strong Fundamentals and Improving Technicals"
-          ]
-        },
-        "quarterly_results": {
-          "status": "Neutral",
-          "summary": "Quarterly earnings cue leans neutral (3 signals)",
-          "highlights": [
-            "TVS to Bajaj Auto: Kotak lifts FY27 volume growth outlook, remains cautious on automakers",
-            "Bajaj Holdings H1FY27 Results: Consolidated profit rises 28% to ₹4,700 crore",
-            "Kotak downgrades TVS Motor, retains 'Sell' on Hero MotoCorp, Bajaj Auto despite raising FY27..."
-          ]
-        },
-        "headlines": [
-          {
-            "title": "TVS to Bajaj Auto: Kotak lifts FY27 volume growth outlook, remains cautious on automakers",
-            "source": "The Financial Express",
-            "published": "Fri, 18 Dec 2026 12:27:45",
-            "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNMHJ6cTF2dzRtX0pneUpFcDQ1S0ZGRTRpU3BJMFZOeVhOV2VPcjk0TWVPN0lkR2JhanF0cVRzZW51NHU3a19DY0lqcGctUWVZdU1VUnZYTnpBVUZvZnVRanJlaVYyVk9xUm9UMnR2Y1RhTFJndHFualFGU3BzbXF2V08xZDNGT0tET0RJTU1wbVdfWW1EWXRMRDRqS0pPbjJMVmdwbHhBRHNrXzJiOXZzRVdSdzhnNE1nZVhDYjdya25sdElUNmxRUWdjazRMMFdmMnfSAdgBQVVfeXFMTUFxdWNScHNNMWNTZVZNNnFOUDRLVFBKcGxEYWxoUjdUYXd3d1RqeXBnb2FrSVh4cHEwQzE3czBGQzdOVS1aaWxQb0lONGRuSG16WHhUelhsd0R0YkhlQjRETlVuVW1qQm5KUkw0eFdoS0xXanVja0lyOVJsbUZqU1NQWGVHNFVESmZ4WjRKdnJ5aWNLMm4wa1o0WDlGSU9wYm1ndEpwa1lxdTlISXlzcFktN2szWUlUT1lqOXZmX3hkb25TTUxrRlFEZTdWMUdaandiLXlVSWRN?oc=5",
-            "sentiment": "Neutral",
-            "score": 0.0,
-            "tags": [
-              "Quarterly Results"
-            ]
-          },
-          {
-            "title": "Bajaj Holdings H1FY27 Results: Consolidated profit rises 28% to ₹4,700 crore",
-            "source": "scanx.trade",
-            "published": "Tue, 22 Dec 2026 02:01:23",
-            "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPNEZfcE5PRkUzVWo0VlpxbHRxVVFyZU9VRWZXMlZmZUFoTkVseHZibDRjTjJHUkhiNXdKTDNHMmJNY294S0piSHYyY2ZycURGajVUaDZ5UlozdTVtcWNqVWpMTGNxcFpOUHRZS3R5N0xENHFHZHFYMWtiVnJpaDB3T0dDMXp5cVZTMUo1aGpVRHJyOXl6WkRpNk0zOC1jT3g2anFxNXlObTZ1V3pVRWFLNnphZVp0VmM5ZjRn?oc=5",
-            "sentiment": "Positive",
-            "score": 4.2,
-            "tags": [
-              "Quarterly Results"
-            ]
-          },
-          {
-            "title": "Weekly Recap: Bajaj Auto gets tax demand and UBS sees 30% volume ABS exposure",
-            "source": "TradingView",
-            "published": "Mon, 21 Dec 2026 01:00:00",
-            "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPTnFqdFpBUTA4VVhWS0lxYUNBZnktcGQ2T3dKV01Ya3B3djFIeHJ6ajlQNlVEd3J4U1d2cU5QVF9udVdlT1hzWXRReVF0bWdBTjQyXzdBbXllOWlzeGdqUkVmQW9OTWxGcU1hS2kySHBibENPYlVHaXc5RjFrRnFrZXl6QXFvWTlja2JlVEY2ZnN2XzNKLUtoeGZRMTNCWHVoeFFOTlpMWjVWeVBNTDBib0pMRW1XS1lUaldSUGNTNjhTZ012WnY2S1NLVzcwZ2Nyd1RN?oc=5",
-            "sentiment": "Negative",
-            "score": -2.9,
-            "tags": [
-              "Major Change"
-            ]
-          },
-          {
-            "title": "Kotak downgrades TVS Motor, retains 'Sell' on Hero MotoCorp, Bajaj Auto despite raising FY27...",
-            "source": "Moneycontrol.com",
-            "published": "Thu, 17 Dec 2026 05:57:06",
-            "link": "https://news.google.com/rss/articles/CBMikwJBVV95cUxPekNubEw0QURuTHhjMEtDd3V1REN2bGVvRmo4MzRaQTVqSHlNdUEzaElfNG16Snc3b0J4bkw0RXBfaVMtNDVxcEFMRTUtOEpLVEV4bHI1X3dQQ0JjODZybTBuZXdETVVsOEptblBNTUxQZFlXbnFEMFFsRHRLeElTMHQtUGlycmJIRnR1TGN1X3FudUxReDdYMlQ4cnFzQkFRS3llZ1Jmbk1nS3NEOXlzQXlZSmxLRkl1TkxRY2hMMDE0OEl3Q2dPOE1KdTlFTWR2WDlFakVkTV95N21JRDNpLV9BbDFFc0s3czl2cllvanh2ZkllVkZHMlluY053T3JYZ0NJb0NXbzNNX1djVUtLbjcyd9IBmAJBVV95cUxNN0JtRzdkYjBlX2FPMjRsS0xtVEpDLXlHbFowemhEaGVhQmRncVc3bWNOYXI0eTdQS1JRWTAwRGhrQkxKdEVqbHVUZlNDZE93TTZRTUotX2xhZUY2dHNfWFJxQ1ExeEo2YlhCblFCX0pJZTNsM3BiQ1BtU3pLSm1iekNzVXA1c0Q3R1I2dGlKTkVURTlNaEg5Y3JmVG5EYlQ5cDBPY1h1RnNCWUJ3RkEyelRCanFUeDM5c0NuakdGdVpTOWtBc1NSQWxtakJiNFdoeXdpOW9qTkpvUHlmY0I2RzB3TVN1QkptbEFBeUJlY1c5TE5uS1ZleWJVYWlzQk00Y3V6dzdKREswbU0tazAydTZsODNrVjUw?oc=5",
-            "sentiment": "Negative",
-            "score": -4.3,
-            "tags": [
-              "Major Change",
-              "Quarterly Results"
-            ]
-          },
-          {
-            "title": "Bajaj Auto Ltd. Upgraded to Buy on Strong Fundamentals and Improving Technicals",
-            "source": "MarketsMojo",
-            "published": "Mon, 21 Dec 2026 02:46:57",
-            "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOUXhXLWNVVW1wQXNMbzJsd1FQXzBlY3p2YU8wZGhWVWtWQVlPampuX2JzTGNDWWdEenpqRjl5RTdxWTVNQlJzQ2dqNlJ4Skdpa1lxdHRXNTlUUk1fMUhSREw1Xzlib1lYbV81UlRzVUxlSGVwcDBiOFFNTFBOZTBRWVptcnBqS3RTTlFEa3lLUXgtYldSRjZVREgxM1VJZjlOanFjU2RXQmVYZGJZWWZJSk8wR3ZmanZwbDZSX2ZhZ1M2SkVvTjFWT2QwSVBnZjBwRVZhc2xuUQ?oc=5",
-            "sentiment": "Positive",
-            "score": 1.9,
-            "tags": [
-              "Major Change"
             ]
           }
         ]
@@ -2340,15 +2185,6 @@
             ]
           },
           {
-            "title": "Tech Mahindra Limited Market Cap – NSE:TECHM",
-            "source": "TradingView",
-            "published": "Wed, 23 Dec 2026 10:17:29",
-            "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5ZWnRleWtlVGJJN2NHSjFiSkFmOHo1UFVYQTFBMk9MZWpKMHJ3d2lTUFhrS1FESVZUcXhQVGI5V0I2aklqUUt0MFJCaFdBd3BlcWgyaWRIc1dLVEZtQWhIWWRSbExTOXlfWU84WlZEeUlmT05nU1RB?oc=5",
-            "sentiment": "Neutral",
-            "score": 0.0,
-            "tags": []
-          },
-          {
             "title": "TECHM Outlook for the Week",
             "source": "Equitypandit",
             "published": "Fri, 18 Dec 2026 08:00:00",
@@ -2367,6 +2203,15 @@
             "tags": [
               "Quarterly Results"
             ]
+          },
+          {
+            "title": "Cipla, Eternal, Tech Mahindra, Max Healthcare top gainers and losers on Nifty and Sensex on Wednesday",
+            "source": "The Economic Times",
+            "published": "Wed, 23 Dec 2026 12:39:48",
+            "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPTTRidFpwaVJzRUdFdEFLdHBDemxlamdFTDhVOVNXeGdOR1FlM0lLdXgybTJKVlVIWnFVaW5IR1E5VFJtZ3c3djRNa01vZlhhWldsRGIzNzFOS1NnYlhVcEV5NnJNWE9Cd3NtcWl0ZXJaMjhoQ1dfb0hvVlV6VjVXLXZwTzczcTdKS290OVNORFZKTnFxVDV3cnRINDJtV1pqZmJ2WHlWcHJ4WXphbDlrWW5od2c1VDltdE10OVhpY2Zfdm4tZ0ZMU3VRTzRSbUFONkxZdFQ1YWwyTUtjYVFhQVVNN04xNHZZSXpHSDNXSUt6ai1EU2haanlrbkswWF9fWlHSAYcCQVVfeXFMTkRBUXZOeTFZNW9uN1lMOUt6OXBYTnNSd082d20xTjhBeUk5M1F1VEQ5TFFMZTJveXVYd09vbTRZLUVVcmVzQkFvclBlWnVxZHVDc1JwTDVKa1dsWDBhdHlwUFl1ZW9ILVhhQnJNM0V0eUZ3NU9XcW93QUxwVmxCandPdG1rRW83NXFGaXdMaDZoZGNNcTZOZXV6dnpJaFI5Q2Nmczc4QU1wTlctZEMxNDJkYk1pQjJJZS0wa1RfTW5pbHpRdE0yMUNBT29BVE4zUXUzMlptdjZUa2F1Z3JrNHZOdHlzczc3ZjExdDBXRjFxdkpIaGkwUlB6YlY1bEhCaUotUk5sQXc?oc=5",
+            "sentiment": "Neutral",
+            "score": 0.0,
+            "tags": []
           }
         ]
       },
@@ -2496,7 +2341,7 @@
           {
             "title": "Sun Pharmaceutical Industries Limited (SUNPHARMA.NS) Stock Price, News, Quote & History",
             "source": "Yahoo! Finance Canada",
-            "published": "Wed, 23 Dec 2026 10:41:37",
+            "published": "Tue, 22 Dec 2026 16:49:39",
             "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFA0SFg1cUYzVVBWT19FYVBESDBQTkc1UmdzZkhjeDlFUkRZV0ZRYWpHc2hsQ20xdzhyZjBFY0pxRHZJckN2ckxJMUxfZ1JPdHR4R1l0TFJ6N1I3SHhm?oc=5",
             "sentiment": "Neutral",
             "score": 0.0,
@@ -2519,6 +2364,85 @@
             "sentiment": "Positive",
             "score": 2.05,
             "tags": []
+          }
+        ]
+      },
+      {
+        "symbol": "TATACONSUM",
+        "name": "Tata Consumer Products",
+        "sector": "FMCG",
+        "last_price": 1159.7,
+        "change_pct": 2.26,
+        "five_day_change_pct": 0.59,
+        "volume_ratio": 0.84,
+        "rsi_14": 57.66,
+        "sentiment": "Neutral",
+        "score": 2.4,
+        "bulk_order": {
+          "status": "Neutral",
+          "summary": "No fresh bulk order / deal wins",
+          "highlights": []
+        },
+        "major_changes": {
+          "status": "Neutral",
+          "summary": "No major management, M&A, or regulatory shock",
+          "highlights": []
+        },
+        "quarterly_results": {
+          "status": "Neutral",
+          "summary": "Quarterly earnings cue leans neutral (2 signals)",
+          "highlights": [
+            "Power Grid, Nestle, Tata Consumer Products Q3 Results Today — Earnings Estimates",
+            "Tata Consumer Products TATACONSUM Trading Window Closed Q3 FY27"
+          ]
+        },
+        "headlines": [
+          {
+            "title": "TATACONSUM Outlook for the Week",
+            "source": "Equitypandit",
+            "published": "Fri, 18 Dec 2026 08:00:00",
+            "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5jb25qMXVQQWpxRGZNUzhXNnRsN2o4V01LbnRYS2Ntdk9HeXQ1ZzJLNW1kMkI2am5RSlRkaHBuMHZEcmgzaUZOZHplV3J0Z1JCcnlHZF9XdHVUVXdMMGlHNzlLbFJ2dnJMV3ZRUnhn?oc=5",
+            "sentiment": "Neutral",
+            "score": 0.0,
+            "tags": []
+          },
+          {
+            "title": "Best Tata Group stocks to buy: Tata Power, Voltas, Tata Consumer Products; check price targets",
+            "source": "Livemint",
+            "published": "Thu, 17 Dec 2026 02:54:25",
+            "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOVkQwS25IR1NrTHZRRlp1Xzk2d0xzem9yandxRWFLUk1Ta1pRMVlwWlRSeEZhSXNVTlMySmpFTEowYTl1eTFWemF0NXRYSnU2QVVtT2NQNnQ3TzNwV18zSHc0U2lvWDlHUFBNaVRJLU5sRlRFbUNtM1dNZldIX3VxX1A2a2Zja1JtaGdPUXdrVVNtQnZzSjcxTEctaUw5cmgtY0lsMnFTSEhIUlNIT2RPcXFCaW1pNmFWR3VkNnhTd1A5M0VBRnk1bHVlZnhLSVdkcTNOZEZ4ZkJackZxZ25yNy1pSWhZeUJBdDlYV0ZnQ25Jd9IB9wFBVV95cUxNWU5BaG9IMmZtVGpQYzNBR3ZwbUFGeFNMb3NLM0JiX2lNX1pzd1VXNTdOVGwwSFV1ck8wVmdqZndVOEUzM1ZZdU5HZE5uQU9BcjNGNFJFajZBVGJvWWo0N291Z0VRYWtLNHAtclRLb0VGeHQ1bEczampQd1VIY3hhZW5fN1ZMajhpMjE5dFdkTnhjTkJuLUVtY1VGMXpXTXdGSDdUekNac29uRmJUd2hBSW9JM0otTHQ5V3N5ZXRzcnd5Y01pdHBRdXA5UG5wT0J4MXRSRkNNX1RSUWlfSmZSRnNwM1djc25KY0U2UlBQbTgydjlUbmNN?oc=5",
+            "sentiment": "Neutral",
+            "score": 0.0,
+            "tags": []
+          },
+          {
+            "title": "Tata Consumer Products schedules Aug-Sep investor meets",
+            "source": "scanx.trade",
+            "published": "Mon, 21 Dec 2026 19:02:00",
+            "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPZVFxOFVnRVFrWnR0SGlmVEtxYU9DbVcyTG1fRWZVVlVQcGxfd3JFdkR5TmdLM1ZNZUhEeFFlSXVMVTFZQm9SekE5QXFzVFlVYWNMWkV4VGpCbTVrZ1lPbDB4REVreElGZm02TjRSU2gxMVREU1FZMzN6UWVxQm15V3laQmdSNnVqRnVYd0k0YjJtbDFVZWNyMWgxZGJzUVRfN2cza29zTThwa1FfdWc?oc=5",
+            "sentiment": "Neutral",
+            "score": 0.0,
+            "tags": []
+          },
+          {
+            "title": "Tata Consumer Products Ltd (TATACONSUM) Financials: Income Statement, Balance Sheet and Cash Flow",
+            "source": "TechGraph",
+            "published": "Sun, 20 Dec 2026 20:59:47",
+            "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9INEFCNWZIN05NcGN5NEM3UXNoRDZtNkdvVEk5V25PSU10ajBWNEdPOHJINWdxaXZxNTZsUVpZcFVOWXBvc3haYUFjNEhFYl83aHhtMHE2d1JoUHpDYmp6SlZXODBISm5aQUhJVVNYVkdER2s?oc=5",
+            "sentiment": "Neutral",
+            "score": 0.0,
+            "tags": []
+          },
+          {
+            "title": "Power Grid, Nestle, Tata Consumer Products Q3 Results Today — Earnings Estimates",
+            "source": "NDTV Profit",
+            "published": "Tue, 22 Dec 2026 08:08:33",
+            "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOZ05LWFVWTXZBWUs5QWVyeFVESVAzQUlYV1lseEZteFBmRE9zSmF1d004NThrSHhEZVhQbzV1Z1lfMmlDblJ3VG5WUnVtTHRKaFhiQmVfNHJYUlVXcXZKWGpZSzhFVDZSYThidi1BYnhoTnpyakxmdHpxamFUdFR1dkljRkNxdzRXV1FISVZHNlE5MlFSWEF6aklJbkdEVU5UR1pQLVRhc2xPQXNwdVBScGVuQTFBZlVfa0ZV0gHDAUFVX3lxTE5PaUZZcW8waE00SEE2VklGOWo0WnNvZlhCUC1qX3c4QlhJZ2ZJSXpaR1VKSEJRSG9qSV9ybTlpNGZXLTFDQ3hicllCQV9BS3FPcTZMZHE2QVR3NTJYUHp6SVFmVV92LTE4eHRNWE9KS1Y2d2Y0OUdPTUpKQzJycTNxcjNoUFNKeVhPU0x2OUFRTENnRzVUNTNDdmxiZVBUOTlUQnU2eEdlOVFJTzJMRTFGMWN6M2J6blZveWFsbHFCaVNJbw?oc=5",
+            "sentiment": "Neutral",
+            "score": 0.0,
+            "tags": [
+              "Quarterly Results"
+            ]
           }
         ]
       },
@@ -2725,7 +2649,7 @@
           {
             "title": "Titan Company Share Price",
             "source": "Upstox",
-            "published": "Tue, 22 Dec 2026 22:53:38",
+            "published": "Wed, 23 Dec 2026 04:51:45",
             "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBLaEdJb1pERXM5Z3lpRHpvd0FueUNpN2V0VGsxc2p6bkhJVmpaaEFHUklFc1dOSUJiMkVBd1RkcmVXQW03aThSdktIMjgwaGtPUGRrWGJDMVN6c0tldTlSc09USm1sRjR0dFE1Ng?oc=5",
             "sentiment": "Neutral",
             "score": 0.0,
@@ -2790,15 +2714,6 @@
         },
         "headlines": [
           {
-            "title": "DRREDDY Share Price Today - Dr Reddys Laboratories on NSE/BSE",
-            "source": "scanx.trade",
-            "published": "Sun, 20 Dec 2026 20:55:42",
-            "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE03S3NFMG8zNnRMb1VRMlUzLVRLQXJvN2NWLTNiaGdfV1dpRDhFVmQ4THlNdGNiZkZPTFEzQWtDbENQNU03bnlrUlRjLVFXWk1VWC15aXRXMlZ0cU05d1dvdk9kMW4?oc=5",
-            "sentiment": "Neutral",
-            "score": 0.0,
-            "tags": []
-          },
-          {
             "title": "Dr Reddy's Labs shares in focus after US FDA issues CRL for biosimilar; Why Nomura sees delay, not derailm",
             "source": "The Economic Times",
             "published": "Mon, 21 Dec 2026 03:55:54",
@@ -2834,6 +2749,15 @@
             "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxORzV2Rkp3RnlfSnF1UldyWnZ1SWo4Vk95U2xlX0IzVFRoX2hsV2tQR3FiQzBYNURrVFhTdUJMQ18xNkpkVXJaYjNVU25tVE5NVkNfU2xRZUptdUpTSUdfdUtIZl9qazUtT1NfQWpwQlEySHZWaGRuVzdrX0lQY1hOQVNCbF96dmtISjBfNmZhWVlKNV9nLTVuelVSYm1pS1E2RV9ESmFtell5TmdjRm9qTy1NU1FfVDdPTVdVUkJBeUVuclNnUWN0eTFsQVZhUVhDY3pxN1FOQ1ZubTdNMUJZcnhCX1ctSGVKaHJ0bUVjeFpyS1BYbHJheDBibXozZVQyMDJ3a05CUlhDZFnSAZACQVVfeXFMTkt3eGNqeU1RZ2ZLUE41UXhaT1ExZW92SEVtemY1azhPTWFoX2pzYlVveUV2RnNNTlRrZGQxS1A0ekV3aEwxWmtRSnlCai1QX1JkUW1pQjJGdVp5UGZHd2FUTFJRUW1OWk56dkFyWlBLRkFSOERnZ1phbTdJVW5qRDRRd1R6dVprVDh1WWJZRnp6bDRQTGhmTTJBVHQxOFkxcXBrelFlcDI0a3VNRmZOcS1MNVZOQjA1MEx5aU16Q2owdGVCd1NGZVNnUnZCNnRhb1M0anQ5bjltMTdSWWVwYXhNUXYxdjJDdVJNdTA4QVp3SlU0NjBNaEw5Wm5BWVRyUTdydnNWdWNUOF9kdFQ4ZDU?oc=5",
             "sentiment": "Positive",
             "score": 1.2,
+            "tags": []
+          },
+          {
+            "title": "GIFT Nifty down 12 pts; DRL, IndusInd, Lupin, RailTel, Zen Tech, Belrise among top stocks in focus",
+            "source": "Business Today",
+            "published": "Mon, 21 Dec 2026 02:28:09",
+            "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxQX3VXQ20tTjN2dmViU1FzVzFiRDhybDNkNFJuTWNqVE54NWxZZWJod2RXV3JfRnZGN2FrQUQxTnVnQl9mSC1GWW1sV0stMW9PcjdIUzBZZnlTU3M2UHZicmJpcVdKQUhKOUVzdnRMUzZxM2ZIWlotRlZlWEw2c3RlRFFRek8xUFlfUnpzd0NxdHctQlZBR1lackZlaGtCQ0c4QnI4aWxEcGNFWkMxTHNGRVF5ZENCRzdrTTJZd01fOEVPbS1ZeDFFVjN1RjVZNUxxbUt1NWhvbWVoeC1fTGwyVlo5aFMzOTVYYlNHRGRiR21RZHhPQkx3ZGdtVEE2VGoxbG5RYnFROTF4SHPSAZACQVVfeXFMUHAxNElLU0R6Z2ljWmpmMG9nYmlzSC1iUEUzc18teXlyUUdCblJ4ZlNGRmpaN3p1RGxaSU9qaTB5cF92NzJVb21ycVZmNjJIc2lLaGwyT1NqcmRkZi1YRlJ5WFpCZkR3YUpEX2JHZ1ZWUEZYalpmaGJfb3NoT2xid2tneXl0dDhQNTVlSFN5bjBtQW91eVUyV21mbExiTy1udXptVXBackRmOWpadUNrS096SHJ5SjdXQm14WVgyaE5jSDh4V21KM3RBWkRqbXNBV2lDdlI5NTVBOTBtelRCdnd6ZlNnNGxsQlZHNmIyLXRfM2dGc3pPZjI4Zm9YRlR2N3VZbHNWNzlnUk0zVzFpeWg?oc=5",
+            "sentiment": "Neutral",
+            "score": 0.0,
             "tags": []
           }
         ]
@@ -2991,16 +2915,16 @@
         ]
       },
       {
-        "symbol": "WIPRO",
-        "name": "Wipro",
-        "sector": "IT",
-        "last_price": 187.06,
-        "change_pct": -1.21,
-        "five_day_change_pct": -0.85,
-        "volume_ratio": 0.4,
-        "rsi_14": 42.68,
+        "symbol": "EICHERMOT",
+        "name": "Eicher Motors",
+        "sector": "Auto",
+        "last_price": 8404.0,
+        "change_pct": 0.5,
+        "five_day_change_pct": -0.31,
+        "volume_ratio": 0.51,
+        "rsi_14": 63.68,
         "sentiment": "Neutral",
-        "score": -1.5,
+        "score": 1.4,
         "bulk_order": {
           "status": "Neutral",
           "summary": "No fresh bulk order / deal wins",
@@ -3008,61 +2932,68 @@
         },
         "major_changes": {
           "status": "Neutral",
-          "summary": "No major management, M&A, or regulatory shock",
-          "highlights": []
+          "summary": "Corporate/regulatory news leans neutral (1 signal)",
+          "highlights": [
+            "HDFC Bank, SBI, Eicher Motors, Eternal, Paytm: Emkay's Top Stock Picks For 2027 As It Sees 15% Nifty Upside | Check Full List"
+          ]
         },
         "quarterly_results": {
           "status": "Neutral",
-          "summary": "Quarterly earnings cue leans neutral (1 signal)",
+          "summary": "Quarterly earnings cue leans neutral (2 signals)",
           "highlights": [
-            "Tech Mahindra beats Wipro market capitalisation, but IT stock wins on returns, revenue and profit? Check comparison"
+            "Eicher Motors posts record Q1 sales, targets 2.45M capacity by FY30",
+            "Eicher Motors Share Price Analysis 2027: Q2, Levels, Risks"
           ]
         },
         "headlines": [
           {
-            "title": "IT stocks mayhem! Infosys, Wipro, LTM tumble up to 31% in 2026. Check full list before year-end",
-            "source": "ET Stocks",
-            "published": "Tue, 22 Dec 2026 09:51:01",
-            "link": "https://economictimes.indiatimes.com/markets/stocks/news/it-stocks-mayhem-infosys-wipro-ltm-tumble-up-to-31-in-2026-check-full-list-before-year-end/slideshow/136939524.cms",
+            "title": "[NSE Filing] General Updates",
+            "source": "NSE Filing",
+            "published": "23-Dec-2026 17:41:16",
+            "link": "https://nsearchives.nseindia.in/corporate/EICHERMOT_23122026174057_SEBI_DisclosureBounce23122026Signed.pdf",
             "sentiment": "Neutral",
             "score": 0.0,
             "tags": []
           },
           {
-            "title": "Wipro Limited (WIPRO.NS) Stock Price, News, Quote & History",
-            "source": "Yahoo! Finance Canada",
-            "published": "Sat, 19 Dec 2026 16:26:46",
-            "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9MeVdWQ21kRnZNeUZmZFFNaTUwYVppS3V1SE1hWG5hdGhrR2FXTlVnNnltaHhRRzlKZUgxamN5UzdjNHZ0OTUxRVduZThYTnN3N1JrbDlxUQ?oc=5",
+            "title": "Eicher Motors Share Price - Live NSE: EICHERMOT Stock Price & Chart",
+            "source": "Upstox",
+            "published": "Wed, 23 Dec 2026 08:29:24",
+            "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9pOTR6MUtLaU9iZ3l6QVAxNVpGYUdyaWI5TVFnRGVUQ1V4TVl5VGtsWklwV3JONHFqOW5fMlNsR2pEczQxaGVibnp0Z0xQYk9IeVVwNjBSQkc4YlNieFFLSktoR2Qwb2M?oc=5",
             "sentiment": "Neutral",
             "score": 0.0,
             "tags": []
           },
           {
-            "title": "Wipro Share Price, Stock Price Today - NSE/BSE Live",
-            "source": "NDTV Profit",
-            "published": "Mon, 21 Dec 2026 08:00:00",
-            "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBEUVl1ZG8xeEJfZENtZGwwc2t0UXdNd09UamlvMkMyVlpZZVk0ei0tOFplQndYUG96em1ucUlQV05DZUd1b2JHU1ZhT1ZwX2VmbldsYjRIOWlubUpnMWZvQjBsNTFMOWlXMjdCU0RB?oc=5",
-            "sentiment": "Neutral",
-            "score": 0.0,
-            "tags": []
-          },
-          {
-            "title": "WIPRO Outlook for the Week",
+            "title": "EICHERMOT Outlook for the Week",
             "source": "Equitypandit",
             "published": "Fri, 18 Dec 2026 08:00:00",
-            "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1rbXFQam1ReFc5bkdMZ2xSQXdpcnFKYzM5cm45ek5VOUdLdGRfX2hNTW9ORnRtU3k4cmdfTDlmQVVSVG4zdUlZTHdqTExFWU90eVA5RW1LVkNtSkVDRlBfc3R3VFN5cFE?oc=5",
+            "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9RMTByazV6Y2t1UUc4c0IxTWp3Nlg5Tm5ISXBhdjdPQjZvLU5zNzBBc2wtR2ZfLUFQc01kd0YyQ3VWNkFOVWlRM3lTd0Z4VGdOTkk0SnNvTGx6SmxMQk45b2tZUDgzM3R0ZXQ3Rw?oc=5",
             "sentiment": "Neutral",
             "score": 0.0,
             "tags": []
           },
           {
-            "title": "Wipro completes extinguishment of 60 crore equity shares",
-            "source": "scanx.trade",
-            "published": "Tue, 22 Dec 2026 06:21:21",
-            "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNYnJfaVZ4eXZqM3pmZzFfOXVRSUxicUEwbmw4YWhMUUljZmYxNURTS3hJeWdhd18wQTdSdWd6elJ0MmxRcUp1eE0tUXhEYTkwaWg4Y2FlUjdsWFdPNWRubzhHbnc4Q3NrUURTNGs4QzhIV0lXVWtUZzNoLXJnaEV3NWdvODA0WExSRWdhbHZLU0hqTThPUnBkdHNPNE9laWRhOXZYZmxhalZjRGlqdFY0?oc=5",
+            "title": "HDFC Bank, SBI, Eicher Motors, Eternal, Paytm: Emkay's Top Stock Picks For 2027 As It Sees 15% Nifty Upside | Check Full List",
+            "source": "NDTV Profit",
+            "published": "Wed, 23 Dec 2026 01:40:07",
+            "link": "https://news.google.com/rss/articles/CBMinwJBVV95cUxNMnY1T204bTNXRkZwRUdPcGZZR19iZ21uM293dmVKVmZLRkxoYjFBem9ySW5YQzFFMmxydFAxUGp4T2RkamFDYmtEYVhGN1VXMks5VUxaQWVjYVR6RlJBc01tc2twZEk1Z3hGazRXZ1hsZDlBN2RCcE5GNGJIN3BsazdCbEVfanFEdzFhYlNUbFpIMVYyZlZ2RElqQWY1V2pPaXJfYmliT1NaSkxKbU5lWWQ2c1JqWHd4MDRfa01CSHpNUzllVktlSE1fWGgteUNYT2pZZjBkdnctbUpqUGtJZkFmRUF4aHY3X2tzZFBiczVzUERNd01JWlZMRklRUDdDRTNFN0JlckJWdnZOSkRvUWd0aWJmVDRiNXhTX1Q1NNIBpwJBVV95cUxONVgwT09MREY5UXIzSlFuY2wwZ2l1am1XM3Z3WUVUaG5vTzZFVDh5RUlMbVJBajV4QmwwVS1GREE2N1liUTZwb1ZLN3N1Zl81SlN5clFfRFluSllHRXVwRHQyRld6ZW1sVHQ1eU43VDVhSzJCWlcwMmVUSnF0R0ZNazhuZ01LR1hvYndmY2ZtdllZdkVMSjROU1dyeWdjaUNGOHozUGVwSEJKUVhFTTJ0TmtPNDFvVjRjN3JsWVYzWmhDbTdXQWE0UmdRM2ZKTHBxVXZ6U3pWdGNraXBlN0RudzkwbWdfVHJZNUpPT2Jtc1VMUVBZZDZMeUM4STlkdjFpRWxlLVdnQU0wLXBfRmw2R2tKMUJtWjlkOE93eWVqVGRYM2JlWVJV?oc=5",
             "sentiment": "Neutral",
             "score": 0.0,
-            "tags": []
+            "tags": [
+              "Major Change"
+            ]
+          },
+          {
+            "title": "Eicher Motors posts record Q1 sales, targets 2.45M capacity by FY30",
+            "source": "scanx.trade",
+            "published": "Tue, 22 Dec 2026 12:59:28",
+            "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNbmJmMDdHZmVwaUtEOE92ME04ZWFJZWZMQnhoOEFzUTRRRXBJbWRVNGJDNUhoNVdJT3VGaHFSUVdidXRybUhoUTVDTjVUWXo2QUU1VGJOOUt4aDBfYTA2aU5pTVhnQ3BuSVVLZGt1enJheHd5QTJUYTBpUmg3QTFpMWJNN0hfejRCRGhHc0pab0paVXBab2FMUEtycXZtOFJoai1EUWhtZHJ4aVNLX3FyckktSlRVaEE?oc=5",
+            "sentiment": "Neutral",
+            "score": 0.0,
+            "tags": [
+              "Quarterly Results"
+            ]
           }
         ]
       },
@@ -3089,10 +3020,8 @@
         },
         "quarterly_results": {
           "status": "Neutral",
-          "summary": "Quarterly earnings cue leans neutral (1 signal)",
-          "highlights": [
-            "HDFC Life Share Price Analysis 2027: Q2 Results, Levels and Risks"
-          ]
+          "summary": "No fresh quarterly earnings surprise cue",
+          "highlights": []
         },
         "headlines": [
           {
@@ -3114,6 +3043,15 @@
             "tags": []
           },
           {
+            "title": "HDFCLIFE Option Chain: Live NSE Option Chain Data, OI & Price",
+            "source": "Kotak Neo",
+            "published": "Fri, 18 Dec 2026 08:00:00",
+            "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxORzB5SG1rdzlLMW1HYThlSW40ejNFSmFFZU5zMXdldmgwRWdSM0otcE9oZWVSQlBwQWxVWlo5U0FNRXdOckVvUlJlYUo1RjZFd3ZzWDczY0dYQ1diMUNmUXlZR0M2ZW5yV1lZQ24wdndfUGdDWmpVTzk0aW9waXBIVDRnM2xaRXRDZGpPc1dWSXo0ZE9iSFZPSg?oc=5",
+            "sentiment": "Neutral",
+            "score": 0.0,
+            "tags": []
+          },
+          {
             "title": "HDFC Life Insurance Co. Ltd. Market Cap – NSE:HDFCLIFE",
             "source": "TradingView",
             "published": "Tue, 22 Dec 2026 10:46:10",
@@ -3127,15 +3065,6 @@
             "source": "NDTV Profit",
             "published": "Wed, 16 Dec 2026 23:30:03",
             "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOTE1nOUtReENHZXFTQ3JBdnFIaGw1OFgzMHczSjMtNE9JVTluWEF6UVJQQldPdGd5clJhMlE5NnZKS0w2cTJtME1OREN2N3p4clVlNXE4N18tb3pLSURJc2JveXZsemp6YzF6bzRqUFk1MjVqVVMtZnE3ZEVEQWZ5VDIxcmd1bUdzQzFuWFUxOFRVY2ZBWmRFaVp6dDdZQWl3am9vQ0ZTYVQtMkxGcEEtaWdvNE5mSXFfNV9XTnp1T0R5YXQ0SWVz0gHPAUFVX3lxTFBneVRRQzVXdEVxVkRMX1hOdFFBX0NBbXZscjFMZVY2Z25tOHJFMDhCT0JNYXh2aHVISVJJU19XdEYyaU9qV3l2MmVhYk9SWGxvTi1BQkU3bnh4NklHTGFUV2JkNzlhZ3l4NFFrbHJ3dzE5UGVIMkZMYWR0UldlVG12YXhIbGFHLXJnWnMtNjc0MTB2T2FvaktsOHVzSzFhTU1lX3pCTWtJNDRCX2hoUk9vOHUwbWFqRDZwMHFYMzBvbzB3VWFteUN4MHB6dUNFOA?oc=5",
-            "sentiment": "Neutral",
-            "score": 0.0,
-            "tags": []
-          },
-          {
-            "title": "HDFC Life files BRSR for FY 2025-26",
-            "source": "scanx.trade",
-            "published": "Wed, 16 Dec 2026 19:22:24",
-            "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQUmNna3hmMGhZbjlRSWVQZjMzUDRzNURmQi1sSm9vb05raW53U214c0Q0ZDhUa2dHSFpTSXQ3SzJMY1VibHRhTjdIQW5DdWJkbW5vMWRNYzFBNkpBenBkZTQyQjBSRlBmczdxMm9PTUtmQ3FxZllpbkRWX2FydDkzYTRZMlBfZFZDRXlvMDgzLVdxWUxpU1Nj?oc=5",
             "sentiment": "Neutral",
             "score": 0.0,
             "tags": []
@@ -3318,16 +3247,15 @@
         },
         "major_changes": {
           "status": "Neutral",
-          "summary": "Corporate/regulatory news leans neutral (1 signal)",
-          "highlights": [
-            "JSW Steel seeks shareholder nod for Piombino Steel merger on Aug 21"
-          ]
+          "summary": "No major management, M&A, or regulatory shock",
+          "highlights": []
         },
         "quarterly_results": {
           "status": "Neutral",
-          "summary": "Quarterly earnings cue leans neutral (1 signal)",
+          "summary": "Quarterly earnings cue leans neutral (2 signals)",
           "highlights": [
-            "JSW Steel Share Price Analysis 2027: Q2 Results, Levels and Risks"
+            "JSW Steel Share Price Analysis 2027: Q2 Results, Levels and Risks",
+            "JSW Steel April '26 Consolidated Crude Steel Production at 21.18 Lakh Tonnes, Down 1% YoY"
           ]
         },
         "headlines": [
@@ -3444,10 +3372,86 @@
             "tags": []
           },
           {
-            "title": "Jio Financial Services, NSE, Jio Platforms, MCX, Tata Motors, Waaree Energies Share में क्या करें?",
-            "source": "YouTube",
-            "published": "Tue, 22 Dec 2026 15:30:08",
-            "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE5hVmxCQWlKRFdPNEQ0a2VEOEdHaU5oUi1WWjFaLU1VRXVpZFE1cGxSZTZKWkJ4eEJtYkNnUmgtN2pwdw?oc=5",
+            "title": "Tata Motors to raise car and SUV prices by 0.5% from Dec 1",
+            "source": "scanx.trade",
+            "published": "Tue, 22 Dec 2026 07:37:29",
+            "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPd0FoMVU2dXZaUXZOV25tTFc5TjUtT3BXLUlCa21SXy1IbXhXQU1Pei1TR2ZQbjNrUU90UEZ2NGxudm1Oc3pQb1BsTEFlSXFpVlMwdEhIWWdnbDBNTTdoYWpxUVVBck5pd1FpM0NPYmlYODB4elFsUzBBNjRLN054ZldDdElJX28wazJjWi1STkMxNTdHTVk2Q0pHX0NsRy1sWnRkTFpoV0h1cEJBVHN6cTF5aEJ3YnN2?oc=5",
+            "sentiment": "Neutral",
+            "score": 0.0,
+            "tags": []
+          }
+        ]
+      },
+      {
+        "symbol": "WIPRO",
+        "name": "Wipro",
+        "sector": "IT",
+        "last_price": 187.06,
+        "change_pct": -1.21,
+        "five_day_change_pct": -0.85,
+        "volume_ratio": 0.4,
+        "rsi_14": 42.68,
+        "sentiment": "Neutral",
+        "score": -0.8,
+        "bulk_order": {
+          "status": "Neutral",
+          "summary": "No fresh bulk order / deal wins",
+          "highlights": []
+        },
+        "major_changes": {
+          "status": "Neutral",
+          "summary": "No major management, M&A, or regulatory shock",
+          "highlights": []
+        },
+        "quarterly_results": {
+          "status": "Neutral",
+          "summary": "Quarterly earnings cue leans neutral (1 signal)",
+          "highlights": [
+            "Tech Mahindra beats Wipro market capitalisation, but IT stock wins on returns, revenue and profit? Check comparison"
+          ]
+        },
+        "headlines": [
+          {
+            "title": "IT stocks mayhem! Infosys, Wipro, LTM tumble up to 31% in 2026. Check full list before year-end",
+            "source": "ET Stocks",
+            "published": "Tue, 22 Dec 2026 09:51:01",
+            "link": "https://economictimes.indiatimes.com/markets/stocks/news/it-stocks-mayhem-infosys-wipro-ltm-tumble-up-to-31-in-2026-check-full-list-before-year-end/slideshow/136939524.cms",
+            "sentiment": "Neutral",
+            "score": 0.0,
+            "tags": []
+          },
+          {
+            "title": "Wipro Limited (WIPRO.NS) Stock Price, News, Quote & History",
+            "source": "Yahoo! Finance Canada",
+            "published": "Sat, 19 Dec 2026 16:26:46",
+            "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9MeVdWQ21kRnZNeUZmZFFNaTUwYVppS3V1SE1hWG5hdGhrR2FXTlVnNnltaHhRRzlKZUgxamN5UzdjNHZ0OTUxRVduZThYTnN3N1JrbDlxUQ?oc=5",
+            "sentiment": "Neutral",
+            "score": 0.0,
+            "tags": []
+          },
+          {
+            "title": "Wipro Share Price, Stock Price Today - NSE/BSE Live",
+            "source": "NDTV Profit",
+            "published": "Mon, 21 Dec 2026 08:00:00",
+            "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBEUVl1ZG8xeEJfZENtZGwwc2t0UXdNd09UamlvMkMyVlpZZVk0ei0tOFplQndYUG96em1ucUlQV05DZUd1b2JHU1ZhT1ZwX2VmbldsYjRIOWlubUpnMWZvQjBsNTFMOWlXMjdCU0RB?oc=5",
+            "sentiment": "Neutral",
+            "score": 0.0,
+            "tags": []
+          },
+          {
+            "title": "WIPRO Outlook for the Week",
+            "source": "Equitypandit",
+            "published": "Fri, 18 Dec 2026 08:00:00",
+            "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1rbXFQam1ReFc5bkdMZ2xSQXdpcnFKYzM5cm45ek5VOUdLdGRfX2hNTW9ORnRtU3k4cmdfTDlmQVVSVG4zdUlZTHdqTExFWU90eVA5RW1LVkNtSkVDRlBfc3R3VFN5cFE?oc=5",
+            "sentiment": "Neutral",
+            "score": 0.0,
+            "tags": []
+          },
+          {
+            "title": "Wipro completes extinguishment of 60 crore equity shares",
+            "source": "scanx.trade",
+            "published": "Tue, 22 Dec 2026 06:21:21",
+            "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNYnJfaVZ4eXZqM3pmZzFfOXVRSUxicUEwbmw4YWhMUUljZmYxNURTS3hJeWdhd18wQTdSdWd6elJ0MmxRcUp1eE0tUXhEYTkwaWg4Y2FlUjdsWFdPNWRubzhHbnc4Q3NrUURTNGs4QzhIV0lXVWtUZzNoLXJnaEV3NWdvODA0WExSRWdhbHZLU0hqTThPUnBkdHNPNE9laWRhOXZYZmxhalZjRGlqdFY0?oc=5",
             "sentiment": "Neutral",
             "score": 0.0,
             "tags": []
@@ -3529,16 +3533,16 @@
         ]
       },
       {
-        "symbol": "COALINDIA",
-        "name": "Coal India",
-        "sector": "Metals & Mining",
-        "last_price": 382.4,
-        "change_pct": -1.53,
-        "five_day_change_pct": 0.05,
-        "volume_ratio": 1.25,
-        "rsi_14": 40.66,
+        "symbol": "BHARTIARTL",
+        "name": "Bharti Airtel",
+        "sector": "Telecom",
+        "last_price": 1990.0,
+        "change_pct": 0.0,
+        "five_day_change_pct": -1.52,
+        "volume_ratio": 0.85,
+        "rsi_14": 41.0,
         "sentiment": "Neutral",
-        "score": -0.6,
+        "score": 0.6,
         "bulk_order": {
           "status": "Neutral",
           "summary": "No fresh bulk order / deal wins",
@@ -3551,53 +3555,51 @@
         },
         "quarterly_results": {
           "status": "Neutral",
-          "summary": "Quarterly earnings cue leans neutral (1 signal)",
-          "highlights": [
-            "Half Yearly Results, Half yearly Earnings for United Van Der"
-          ]
+          "summary": "No fresh quarterly earnings surprise cue",
+          "highlights": []
         },
         "headlines": [
           {
-            "title": "[NSE Filing] Trading Window",
-            "source": "NSE Filing",
-            "published": "23-Dec-2026 14:48:22",
-            "link": "https://nsearchives.nseindia.in/corporate/COALINDIA_23122026144743_TWC.pdf",
+            "title": "BHARTIARTL Share Price Today - Bharti Airtel on NSE/BSE",
+            "source": "scanx.trade",
+            "published": "Tue, 22 Dec 2026 17:43:33",
+            "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1NenFfV0tfelcwTUZ5SVFva2hGZUdqekowbmVqMXpIQnFRVkgwakU4MlpTUHNSVzU0Z2dXQzRpNW1zVl9pVndxWFVSRzhKTnhPWnVqa09hbUk?oc=5",
             "sentiment": "Neutral",
             "score": 0.0,
             "tags": []
           },
           {
-            "title": "Coal India Dividend: Check Dividend History, Record, Ex-Dividend & Announcement Date",
-            "source": "Kotak Neo",
-            "published": "Tue, 22 Dec 2026 21:01:53",
-            "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBrTGtOMER2SUxOWEJGQUoyQTdwZnkySDZDaWRwMVQ4MUhQdDAyd0ktdmZ5R2R6SjhMdmMtZ1FJNnRPTjhPeXJkVEdBb2JiSXlWenJXU09ka1hvdmt2dF9leEhMSE9LVlpZQ1BNaXJ4X2pjVW8?oc=5",
-            "sentiment": "Positive",
-            "score": 1.2,
+            "title": "Bharti Airtel Ltd – Share Price, Fundamentals & Ratios",
+            "source": "Multibagg AI",
+            "published": "Fri, 18 Dec 2026 06:33:17",
+            "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBZOWk5eVh2WjB4anVMbFRuVGptejV4azRZSmtQcExrUF8xX0dsenhhN1hpLXBWWV91YnRPQjVLMFAzaDhQSW9yMHJtcGlEcTI5OUxvaHFmZ3NMcl94WGFEZHVpdWRKMkprSU5n?oc=5",
+            "sentiment": "Neutral",
+            "score": 0.0,
             "tags": []
           },
           {
-            "title": "COALINDIA Outlook for the Week",
+            "title": "Bharti Airtel Limited (BHARTIARTL.NS) stock price, news, quote and history",
+            "source": "Yahoo Finance UK",
+            "published": "Fri, 18 Dec 2026 10:09:21",
+            "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5OWFBIR0tIelhWTmI5OFlTS0NfOWpDdklXLTdvNVM1djZSLXNsSWVfUmRweXBBNVEwcTJPRm1XQW42emhYRkVDbllpUXU2ZXFKQm5sR3dfbFg3Z1Z0MWc?oc=5",
+            "sentiment": "Neutral",
+            "score": 0.0,
+            "tags": []
+          },
+          {
+            "title": "Bharti Airtel Limited Market Cap – NSE:BHARTIARTL",
+            "source": "TradingView",
+            "published": "Wed, 23 Dec 2026 02:58:13",
+            "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5wMW1JeDh4TDhnTjR2YTIycVZUekEyLXdNdUxPSk1jQWVsZ2RtUnRlS1cxVlZpNzJ3NWdfejNTb3kzMV9lS1RTSldCR2R0OG9ESDllVFFVYnoyVkgzd1NNVkx4TlFWal9Oemk3NnZCa3B5Zmdidll4cjV0MWFzQQ?oc=5",
+            "sentiment": "Neutral",
+            "score": 0.0,
+            "tags": []
+          },
+          {
+            "title": "BHARTIARTL Outlook for the Week",
             "source": "Equitypandit",
             "published": "Fri, 18 Dec 2026 08:00:00",
-            "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5NVnlSSGhvcUg5MGhOTW5fV01CWXYxcm80WVhtQ0U5SHNOSmJUbGJLVDU2Y19WRzBxU1l1bUs4eVA4THFJRHZrOTlnQlR2ZTZRRktidk0yVmhHVjk1SnZtZG10Uld4MVlGdE8wag?oc=5",
-            "sentiment": "Neutral",
-            "score": 0.0,
-            "tags": []
-          },
-          {
-            "title": "MAHANADI COALFIELDS LTD Share Price",
-            "source": "Upstox",
-            "published": "Wed, 23 Dec 2026 08:16:26",
-            "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5QbzVtVHlHdDFtTVVTWWJzMHA2dmZTbEVQZkdYdzNWV2d0RWdPaVpzbWdNWm53MFRYTkJvZFcwaUJ3ZU5NZ0JBOVBmS3Zack5RTUlaUEI2cFI5dkhROWtuWHg3N0FEZmVRNl9tbWdNTQ?oc=5",
-            "sentiment": "Neutral",
-            "score": 0.0,
-            "tags": []
-          },
-          {
-            "title": "Coal India Balance Sheet Explained | Coal India Financial Statement Analysis & Accounts - Moneycontrol",
-            "source": "Moneycontrol.com",
-            "published": "Mon, 21 Dec 2026 17:46:14",
-            "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQZW1QbWoySVRiT3JXR25QWGNGZk1SdGhuN2hTaHUxNExuU2I3S1J3Y0tyNG1aSklvVWZGVTZ3Rng5eTltZ2RRcVBZT1pYYnVrLWNxRXdXVV9Id1ZlVVVFQzR3cDBhcEFodkliYXFaVjVfSl9Ndm5mZHowcXJBNm5TZEV3?oc=5",
+            "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1jV1Qybmo1cmthSkpDU2xKUXk2alM0RVE4QzhLNzkxZFRMc2g4NUF4VWhZVW1yUEJrNFZvZkx2NUFRU1pIOXh2ZENxYjlWSmc0UjdPT1ViRFBBdmRCWU02TkhwY3V1bGVuR0RBZ3JR?oc=5",
             "sentiment": "Neutral",
             "score": 0.0,
             "tags": []
@@ -4083,15 +4085,15 @@
     "agent_id": "agent_2",
     "agent_name": "Global Macro, Gold & Crude Oil Analyst",
     "global_sentiment": "Positive",
-    "global_score": 11.1,
-    "global_summary": "Global cues: Positive (S&P 500 -0.11%, score +11.1).",
+    "global_score": 13.7,
+    "global_summary": "Global cues: Positive (S&P 500 +0.05%, score +13.7).",
     "global_markets": [
       {
         "ticker": "^GSPC",
         "name": "S&P 500",
         "region": "US",
-        "price": 7340.98,
-        "change_pct": -0.11,
+        "price": 7353.18,
+        "change_pct": 0.05,
         "impact_on_india": "Neutral",
         "impact_sectors": "IT, Broad Market"
       },
@@ -4099,8 +4101,8 @@
         "ticker": "^IXIC",
         "name": "Nasdaq Composite",
         "region": "US",
-        "price": 24868.23,
-        "change_pct": -0.6,
+        "price": 24923.85,
+        "change_pct": -0.37,
         "impact_on_india": "Negative",
         "impact_sectors": "IT, Tech"
       },
@@ -4108,9 +4110,9 @@
         "ticker": "^DJI",
         "name": "Dow Jones",
         "region": "US",
-        "price": 49899.09,
-        "change_pct": 0.2,
-        "impact_on_india": "Neutral",
+        "price": 49985.65,
+        "change_pct": 0.37,
+        "impact_on_india": "Positive",
         "impact_sectors": "Industrials, Banking"
       },
       {
@@ -4136,16 +4138,16 @@
         "name": "US 10Y Yield",
         "region": "US Macro",
         "price": 5.03,
-        "change_pct": 0.36,
-        "impact_on_india": "Neutral",
+        "change_pct": 0.44,
+        "impact_on_india": "Negative",
         "impact_sectors": "Banking, IT, FII Flows"
       },
       {
         "ticker": "DX-Y.NYB",
         "name": "US Dollar Index (DXY)",
         "region": "FX",
-        "price": 106.37,
-        "change_pct": 0.2,
+        "price": 106.33,
+        "change_pct": 0.16,
         "impact_on_india": "Neutral",
         "impact_sectors": "IT, Pharma, FII Flows"
       },
@@ -4253,19 +4255,21 @@
         "impact_note": "Broad FII / Nifty sentiment cue"
       },
       {
-        "title": "US stocks end lower as Nvidia sinks 4.6%; chip curbs and oil price rattle markets",
-        "source": "The Financial Express",
-        "published": "Wed, 23 Dec 2026 01:27:33",
-        "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxObDZnNlhnYTNPQl8tX2lNSUlfT1VrYmZMcFk0YUkyRGlBbGUxS3NrT0t4V2NhUFNObnhja2FQQzAtMXFKdFRhdnlZOS1TanI1Wmx4UjJqQXVQNG51SGJUQk5USGRqRVlUbXJvUmdodmFCS25FRmVyRGN3OXFuVk1oSVlFd2c0OW1TVlZPeW54SVhWbUVJYnFHeUxvMTlSYzVRV0tnN3RoTFpYUHNBRFA5QWt3bnZzTU1HMlA1OG05Q0hPOFNJeFkwSWlOOEt1YTRLX1FHWHZUaUwzSHE2OGpQdFZReXlzbjVYOVB1X19zVGQ0bktTUV9n0gH-AUFVX3lxTE1BR1Zyd2ltWW5KVk9relhkZS02WU5iWXVXaU5TYms4UlE4OEV1ZmJITFV0dkhIYlhod3NzbWJIYjh3cUJhSWszUlBiY20wcldCOUVPN05wVDUtLTRBTDdvU09KcklVeXpOU0d2MWxMNUdzNE10M2hXVTczcGFQdmJyQmNkdnFsUmVmVk9vUWs0Qk9mX3k5SmZDQVROeXQtdnVFSFlBbWxHRlk1TExxdF85Rm9BOVUwYS0yN0dGZllfV0hTQ2ZjbTZXODFjRU5MbzVncGRWRkVHVTRPTGFKd2huWjl5OFY2ejNmYnRQTlowLWxtbHROUnF5aGtONW5n?oc=5",
-        "sentiment": "Negative",
+        "title": "Asian Markets Today: Kospi Jumps Nearly 2%, Nikkei Slips; Wall Street's Tech Sell-Off Keeps Investors Cautious",
+        "source": "NDTV Profit",
+        "published": "Wed, 23 Dec 2026 00:51:37",
+        "link": "https://news.google.com/rss/articles/CBMinwJBVV95cUxNd19jTVdwZjlTUW1nWktVNjFkc1ZNTS1CTXdhZkZNZjF4NEl5bGJpQ0N4UU9XbnRUU3B6Z1NVUjZwcnRocnBPWEstazNOX3FqaHlpUzgtSTE1SVFOOXFLN1hBajJ2REtmSEtNckRlZ1pZYnhJeVBrSnFjazZfVXktMGUxenVkZjByODd0NWpPb0dKY2x3S25uaXBnRUhCOU9ieC0yN19LX3JKY29pQ1hCSGkyRFpndEgwc0I2UWFpdW1ZeVI2eXVXdE4wOU9kRXQ3T1oxMkMzR0NwblFxenpMaXF3QnJvWmNfVFc1VGFvYVREaGVBYlJaeDZmenk5dk1BOTMzcW9oTTczVEoxbHFYTHdNQTZEU2I4LVFUZnMwTdIBpwJBVV95cUxPSDhWblNDbk81YnJFVnNrUTlRcUY3dGEyUGI4WUZjbkFBMlRzakVwZ1pSbldnZDdkUnY0US1vbmRwRTRhYXVQOWVIVWZJTHZMVEFYbFZHT1JHbUxPQUd4Z0pZSFp6TXBNWUFMZFhXZmJZTS1pSmtBZHotOXlldDhSeldKWU5haXZhMy1ZdHgxNEd6RW1HM1NUVmJHRElITlNSQWgzbmRmcmZsUW9fLUs1eDJuRFhSSG9IbjRHeXVXRVEyQnM4T2NZU2RIRUlTS2R0RmlNaU9iQTNha1Vjckh1TUFOeThzNHNhZ2lWdnlUeDc3N0F5TXYtOFNJVjhtS3h0UjZmQmVUQXBENlZJVjRZRnFrSndLX2h0Q0M4V0xtemp4Z3RjdUlv?oc=5",
+        "sentiment": "Neutral",
         "affected_sectors": [
-          "Oil & Gas"
+          "IT"
         ],
         "affected_stocks": [
-          "RELIANCE",
-          "ONGC"
+          "TCS",
+          "INFY",
+          "HCLTECH",
+          "WIPRO"
         ],
-        "impact_note": "Energy & refining margin cue"
+        "impact_note": "US Tech/IT demand cue"
       },
       {
         "title": "GIFT Nifty marginally down, signals weak start for Sensex, Nifty; Asian markets mixed, Brent above $93",
@@ -4379,24 +4383,24 @@
       "Pharma": "Neutral",
       "Metals & Mining": "Neutral",
       "Auto": "Negative",
-      "Oil & Gas": "Negative"
+      "Oil & Gas": "Neutral"
     },
     "commodities_sentiment": "Positive",
     "commodities_score": 37.5,
     "gold_sentiment": "Neutral",
     "crude_sentiment": "Negative",
-    "commodities_summary": "Gold Neutral · Brent $88.64 (-5.60%) [Negative] → India impact Positive.",
+    "commodities_summary": "Gold Neutral · Brent $88.60 (-5.64%) [Negative] → India impact Positive.",
     "commodities": [
       {
         "ticker": "GC=F",
         "name": "Gold Futures (COMEX)",
         "category": "gold",
         "unit": "USD/oz",
-        "price": 3618.1,
-        "change_pct": 0.3,
-        "five_day_change_pct": -0.57,
-        "rsi_14": 40.16,
-        "volume_ratio": 0.5,
+        "price": 3618.9,
+        "change_pct": 0.32,
+        "five_day_change_pct": -0.55,
+        "rsi_14": 40.23,
+        "volume_ratio": 0.53,
         "flow_signal": "Range-bound / Balanced",
         "commodity_sentiment": "Neutral",
         "india_equity_impact": "Neutral",
@@ -4432,11 +4436,11 @@
         "name": "Brent Crude Oil",
         "category": "crude",
         "unit": "USD/bbl",
-        "price": 88.64,
-        "change_pct": -5.6,
-        "five_day_change_pct": 2.85,
-        "rsi_14": 45.03,
-        "volume_ratio": 0.93,
+        "price": 88.6,
+        "change_pct": -5.64,
+        "five_day_change_pct": 2.81,
+        "rsi_14": 44.97,
+        "volume_ratio": 1.0,
         "flow_signal": "Heavy Sell-off",
         "commodity_sentiment": "Negative",
         "india_equity_impact": "Positive",
@@ -4493,11 +4497,11 @@
         "name": "WTI Crude Oil",
         "category": "crude",
         "unit": "USD/bbl",
-        "price": 81.36,
-        "change_pct": -3.53,
-        "five_day_change_pct": 3.85,
-        "rsi_14": 46.61,
-        "volume_ratio": 0.61,
+        "price": 81.4,
+        "change_pct": -3.49,
+        "five_day_change_pct": 3.91,
+        "rsi_14": 46.68,
+        "volume_ratio": 0.65,
         "flow_signal": "Heavy Sell-off",
         "commodity_sentiment": "Negative",
         "india_equity_impact": "Positive",
@@ -5619,33 +5623,33 @@
     "expiry": "29-Dec-2026",
     "lot_size": 65,
     "spot_price": 25526.0,
-    "spot_trigger": "Buy on 5m candle sustain below 25,312.4 (PDL: 25,312.4)",
+    "spot_trigger": "Filtered 15m ORB: Buy PE on 15m candle CLOSE (body ≥ 55%) below First 15m Low (09:40–11:30 AM IST, below Pivot 25,454.8)",
     "entry_price": 155.6,
     "entry_zone": "₹149.4 – ₹161.8",
-    "stop_loss": 105.8,
-    "spot_stop_loss": 25631.4,
-    "spot_target_1": 25315.2,
-    "spot_target_2": 25209.8,
-    "target_1": 247.7,
-    "target_2": 302.5,
-    "risk_reward": "1:1.8 (T1) / 1:2.9 (T2)",
-    "confidence": 38.2,
+    "stop_loss": 127.6,
+    "spot_stop_loss": 25579.8,
+    "spot_target_1": 25490.0,
+    "spot_target_2": 25436.2,
+    "target_1": 174.3,
+    "target_2": 202.3,
+    "risk_reward": "1:0.7 (T1) / 1:1.7 (T2)",
+    "confidence": 38.4,
     "pricing_source": "Live Groww Option Chain (groww.in)",
     "market_regime": "Balanced Volatility (India VIX 13.07) — Favorable regime for ATM directional option buying.",
     "india_vix": 13.07,
     "rationale": [
-      "Composite NIFTY 50 score: -5.2/100 (1/5 pillars aligned Bearish).",
+      "Composite NIFTY 50 score: -5.6/100 (1/5 pillars aligned Bearish).",
       "Technicals (Neutral, +1.9) + Price Action (Negative, Lower Highs & Lower Lows (Bearish Downtrend)).",
       "CPR Structure: Average CPR (Normal Directional Range). Pivot 25,454.8 · PDH 25,526.0 · PDL 25,312.4.",
       "NSE Option Chain PCR 0.83 · Max Pain 25500.0 · Call Wall 26000 / Put Wall 25500."
     ],
     "risk_warnings": [
-      "Signals are mixed with no clean directional edge — capital preservation beats forcing a trade. Enjoy your day off!",
-      "Avoid 9:15 AM opening whipsaw — confirm 9:20–9:25 AM opening range before entry.",
-      "Strict SL at ₹105.8 (max risk ≈ ₹3,237 per 1 lot of 65 qty)."
+      "Signals are mixed or not aligned with Daily Pivot/15m EMA20 — Enjoy your day off!",
+      "Filtered 15m ORB Rule: Enter ONLY between 09:40–11:30 AM IST after a strong 15m candle close (body ≥ 55%).",
+      "Strict -18% SL at ₹127.6 (max risk ≈ ₹1,820 per 1 lot of 65 qty); Target 1 = +12% (₹174.3)."
     ],
     "agent_votes": {
-      "Nifty 50 Stocks": "Positive",
+      "Nifty 50 Stocks": "Neutral",
       "Global Macro": "Positive",
       "Gold & Crude": "Positive",
       "Technical Indicators": "Neutral",
@@ -5661,15 +5665,15 @@
       "atm_iv": null
     },
     "morning_checklist": [
-      "08:30–09:00 AM: Review NIFTY 50 Call, Spot Trigger & past Track Record.",
-      "09:00–09:08 AM: Check NSE Pre-Open vs PDH/PDL for Gap Up / Gap Down.",
-      "09:15–09:25 AM: Let opening 10-min spike settle; mark 15m Opening Range.",
-      "Execution: Enter NIFTY 25550 PE only on Spot Trigger & place hard SL.",
-      "Trail SL to cost once Target 1 hits; avoid late-afternoon theta decay."
+      "09:15–09:30 AM: Mark First 15-min Candle High (ORH) & Low (ORL); skip if range > 0.65% or Gap > 0.80%.",
+      "Trend Filter: Confirm NIFTY is below Daily Pivot (25,454.8) & 15m EMA 20.",
+      "09:40–11:30 AM: Wait for 1 full 15m candle CLOSE (body ≥ 55%) below ORL.",
+      "Execution: Buy NIFTY 25550 PE with hard -18% SL (₹127.6) & +12% Target 1 (₹174.3).",
+      "No fresh entries after 11:30 AM IST; book at +12% (66.7% 1Y WR) or trail SL to cost for +30% T2."
     ],
     "decision_details": {
       "headline": "NIFTY 25550 PE — ENJOY DAY OFF",
-      "summary": "Decision blends Technicals (Neutral), Price Action (Negative), Nifty 50 Breadth (Positive), Global Macro (Positive), and Commodities (Positive).",
+      "summary": "Decision blends Technicals (Neutral), Price Action (Negative), Nifty 50 Breadth (Neutral), Global Macro (Positive), and Commodities (Positive).",
       "factors": [
         {
           "name": "NIFTY 50 Technical Indicators (EMA, RSI, MACD, Supertrend, ADX)",
@@ -5685,21 +5689,21 @@
         },
         {
           "name": "Nifty 50 Constituents Breadth (Orders, Changes & Results)",
-          "score": 44.6,
-          "signal": "Positive",
-          "detail": "Nifty 50 breadth is Positive: 10 Positive, 1 Negative, 39 Neutral. Leaders: ADANIPORTS, BEL, ONGC, ULTRACEMCO."
+          "score": 46.3,
+          "signal": "Neutral",
+          "detail": "Nifty 50 breadth is Neutral: 9 Positive, 3 Negative, 38 Neutral. Leaders: ADANIPORTS, BEL, ONGC, ULTRACEMCO."
         },
         {
           "name": "Global Markets & Cross-Border Macro Cues",
-          "score": 44.5,
+          "score": 43.1,
           "signal": "Positive",
-          "detail": "Global cues: Positive (S&P 500 -0.11%, score +11.1)."
+          "detail": "Global cues: Positive (S&P 500 +0.05%, score +13.7)."
         },
         {
           "name": "Gold & Crude Oil Impact on NIFTY 50",
           "score": 31.2,
           "signal": "Positive",
-          "detail": "Gold Neutral · Brent $88.64 (-5.60%) [Negative] → India impact Positive."
+          "detail": "Gold Neutral · Brent $88.60 (-5.64%) [Negative] → India impact Positive."
         }
       ],
       "technical_snapshot": {
@@ -5709,27 +5713,27 @@
         "PDH / PDL": "25,526.0 / 25,312.4",
         "Daily ATR (14)": "301.2 pts (1.18%)",
         "India VIX": "13.07",
-        "Spot SL / T1 / T2": "25,631 / 25,315 / 25,210",
+        "Spot SL / T1 / T2": "25,580 / 25,490 / 25,436",
         "Pricing Source": "Live Groww Option Chain (groww.in)"
       },
       "catalysts": [
-        "Composite NIFTY 50 score: -5.2/100 (1/5 pillars aligned Bearish).",
+        "Composite NIFTY 50 score: -5.6/100 (1/5 pillars aligned Bearish).",
         "Technicals (Neutral, +1.9) + Price Action (Negative, Lower Highs & Lower Lows (Bearish Downtrend)).",
         "CPR Structure: Average CPR (Normal Directional Range). Pivot 25,454.8 · PDH 25,526.0 · PDL 25,312.4.",
         "NSE Option Chain PCR 0.83 · Max Pain 25500.0 · Call Wall 26000 / Put Wall 25500."
       ],
-      "invalidation_rule": "Exit immediately if Option hits ₹105.8 OR NIFTY Spot breaches 25,631.4.",
+      "invalidation_rule": "Exit immediately if Option hits ₹127.6 OR NIFTY Spot breaches 25,579.8.",
       "risk_notes": [
-        "Signals are mixed with no clean directional edge — capital preservation beats forcing a trade. Enjoy your day off!",
-        "Avoid 9:15 AM opening whipsaw — confirm 9:20–9:25 AM opening range before entry.",
-        "Strict SL at ₹105.8 (max risk ≈ ₹3,237 per 1 lot of 65 qty)."
+        "Signals are mixed or not aligned with Daily Pivot/15m EMA20 — Enjoy your day off!",
+        "Filtered 15m ORB Rule: Enter ONLY between 09:40–11:30 AM IST after a strong 15m candle close (body ≥ 55%).",
+        "Strict -18% SL at ₹127.6 (max risk ≈ ₹1,820 per 1 lot of 65 qty); Target 1 = +12% (₹174.3)."
       ],
       "news": []
     },
     "disclaimer": "Algorithmic pre-market research for educational and analytical purposes only. Not SEBI-registered investment advice. Naked option buying carries high risk; verify live bid-ask spreads, 9:15–9:25 AM opening range, and position sizing."
   },
   "track_record": {
-    "last_verified_ist": "23 Dec 2026, 11:08:11 PM IST",
+    "last_verified_ist": "23 Dec 2026, 11:53:52 PM IST",
     "total_calls": 0,
     "evaluated_calls": 0,
     "open_calls": 0,

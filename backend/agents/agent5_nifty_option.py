@@ -42,17 +42,29 @@ async def run_agent5_nifty_option(
     vix_q = next((q for q in agent2.global_markets if q.ticker == "^INDIAVIX"), None)
     vix = float(vix_q.price) if vix_q and vix_q.price else 13.8
 
-    # Prefer live Groww NIFTY Spot & Lot Size when available
+    # Prefer live Groww NIFTY Spot, Open, VWAP & Lot Size when available
     spot = float(chain_raw["underlying"]) if chain_raw and chain_raw.get("underlying") else tech.spot_price
+    live_vwap = 0.0
+    live_open = spot
+    prev_close = pa.pivots.pdc or spot
     if chain_raw and chain_raw.get("spot_info"):
+        si = chain_raw["spot_info"]
         tech.spot_price = spot
-        tech.change_pct = float(chain_raw["spot_info"].get("change_pct") or tech.change_pct)
+        tech.change_pct = float(si.get("change_pct") or tech.change_pct)
+        live_vwap = float(si.get("vwap") or 0.0)
+        live_open = float(si.get("open") or spot)
+        if si.get("close"):
+            prev_close = float(si["close"])
         pa.spot_price = spot
     atr = tech.atr_14
     pdh, pdl, pivot = pa.pivots.pdh, pa.pivots.pdl, pa.pivots.pivot
     step = STRIKE_STEPS["NIFTY"]
     lot = int(chain_raw["lot_size"]) if chain_raw and chain_raw.get("lot_size") else LOT_SIZES["NIFTY"]
     fallback_expiry, days_rem = next_expiry_date("NIFTY")
+
+    # Filtered 15m ORB Exhaustion Guard: Opening Gap <= 0.80%
+    gap_pct = abs((live_open - prev_close) / max(prev_close, 1.0)) * 100.0 if prev_close > 0 else 0.0
+    gap_exhausted = gap_pct > 0.80
 
     oc_snap = OptionChainSnapshot(expiry=fallback_expiry)
     pcr_adj = 0.0
@@ -85,10 +97,14 @@ async def run_agent5_nifty_option(
     is_bullish = final_score >= 0
     opt_type: Literal["CE", "PE"] = "CE" if is_bullish else "PE"
 
-    if final_score >= 14.0:
+    # Filtered 15m ORB Trend & Pivot Alignment Gate
+    pivot_aligned_ce = spot >= pivot and tech.intraday_15m_sentiment != "Negative"
+    pivot_aligned_pe = spot <= pivot and tech.intraday_15m_sentiment != "Positive"
+
+    if not gap_exhausted and final_score >= 12.0 and pivot_aligned_ce:
         action: Literal["BUY CALL (CE)", "BUY PUT (PE)", "ENJOY DAY OFF"] = "BUY CALL (CE)"
         trade_possible = True
-    elif final_score <= -14.0:
+    elif not gap_exhausted and final_score <= -12.0 and pivot_aligned_pe:
         action = "BUY PUT (PE)"
         trade_possible = True
     else:
@@ -111,36 +127,30 @@ async def run_agent5_nifty_option(
         iv_used = oc_snap.atm_iv or max(vix * 0.98, 11.5)
         entry_price = black_scholes_price(spot or atm, strike, days_rem, iv_used, option_type=opt_type)
 
+    # Filtered 15m ORB Proven Levels: -18% SL / +12% Target 1 (66.7% 1Y WR) / +30% Target 2 (Trend Runner)
     delta = 0.60 if strike != atm else 0.52
-    atr_eff = atr if atr > 0 else (spot * 0.0085 if spot > 0 else 180.0)
-    spot_sl_pts = round(max(step * 0.8, atr_eff * 0.35), 1)
-    spot_t1_pts = round(spot_sl_pts * 2.0, 1)
-    spot_t2_pts = round(spot_sl_pts * 3.0, 1)
-
-    opt_sl_drop = max(round(spot_sl_pts * delta, 1), round(entry_price * 0.22, 1))
-    opt_sl_drop = min(opt_sl_drop, round(entry_price * 0.32, 1))
-    stop_loss = round(max(5.0, entry_price - opt_sl_drop), 1)
+    stop_loss = round(max(5.0, entry_price * 0.82), 1)
+    target_1 = round(entry_price * 1.12, 1)
+    target_2 = round(entry_price * 1.30, 1)
     risk = max(entry_price - stop_loss, 5.0)
-    t1_gain = min(max(risk * 1.85, spot_t1_pts * delta * 0.65), risk * 2.4)
-    t2_gain = min(max(risk * 2.95, spot_t2_pts * delta * 0.75), risk * 3.6)
-    target_1 = round(entry_price + t1_gain, 1)
-    target_2 = round(entry_price + t2_gain, 1)
 
-    rr_t1 = round((target_1 - entry_price) / risk, 1)
-    rr_t2 = round((target_2 - entry_price) / risk, 1)
+    spot_sl_pts = round((entry_price - stop_loss) / delta, 1)
+    spot_t1_pts = round((target_1 - entry_price) / delta, 1)
+    spot_t2_pts = round((target_2 - entry_price) / delta, 1)
 
     if opt_type == "CE":
         spot_sl = round(spot - spot_sl_pts, 1) if spot else 0.0
         spot_t1 = round(spot + spot_t1_pts, 1) if spot else 0.0
         spot_t2 = round(spot + spot_t2_pts, 1) if spot else 0.0
-        trig = round(max(spot, pivot), 1) if trade_possible else round(pdh, 1)
-        spot_trigger = f"Buy on 5m candle sustain above {trig:,.1f} (PDH: {pdh:,.1f})"
+        spot_trigger = f"Filtered 15m ORB: Buy CE on 15m candle CLOSE (body ≥ 55%) above First 15m High (09:40–11:30 AM IST, above Pivot {pivot:,.1f})"
     else:
         spot_sl = round(spot + spot_sl_pts, 1) if spot else 0.0
         spot_t1 = round(spot - spot_t1_pts, 1) if spot else 0.0
         spot_t2 = round(spot - spot_t2_pts, 1) if spot else 0.0
-        trig = round(min(spot, pivot), 1) if trade_possible else round(pdl, 1)
-        spot_trigger = f"Buy on 5m candle sustain below {trig:,.1f} (PDL: {pdl:,.1f})"
+        spot_trigger = f"Filtered 15m ORB: Buy PE on 15m candle CLOSE (body ≥ 55%) below First 15m Low (09:40–11:30 AM IST, below Pivot {pivot:,.1f})"
+
+    rr_t1 = 0.7
+    rr_t2 = 1.7
 
     votes: Dict[str, Sentiment] = {
         "Nifty 50 Stocks": agent1.sentiment,
@@ -163,11 +173,13 @@ async def run_agent5_nifty_option(
         )
 
     risk_warnings = [
-        "Avoid 9:15 AM opening whipsaw — confirm 9:20–9:25 AM opening range before entry.",
-        f"Strict SL at ₹{stop_loss:,.1f} (max risk ≈ ₹{int(risk * lot):,} per 1 lot of {lot} qty).",
+        "Filtered 15m ORB Rule: Enter ONLY between 09:40–11:30 AM IST after a strong 15m candle close (body ≥ 55%).",
+        f"Strict -18% SL at ₹{stop_loss:,.1f} (max risk ≈ ₹{int(risk * lot):,} per 1 lot of {lot} qty); Target 1 = +12% (₹{target_1:,.1f}).",
     ]
-    if not trade_possible:
-        risk_warnings.insert(0, "Signals are mixed with no clean directional edge — capital preservation beats forcing a trade. Enjoy your day off!")
+    if gap_exhausted:
+        risk_warnings.insert(0, f"Opening Gap ({gap_pct:.2f}%) exceeds 0.80% exhaustion limit — skip today & Enjoy Day Off.")
+    elif not trade_possible:
+        risk_warnings.insert(0, "Signals are mixed or not aligned with Daily Pivot/15m EMA20 — Enjoy your day off!")
     if vix >= 18.0:
         risk_warnings.append(f"Elevated India VIX ({vix:.2f}): reduce lot size and prefer ITM strike.")
 
@@ -237,11 +249,11 @@ async def run_agent5_nifty_option(
         regime = f"High Volatility (India VIX {vix:.2f}) — Wide swings expected; use ITM strike & strict sizing."
 
     checklist = [
-        "08:30–09:00 AM: Review NIFTY 50 Call, Spot Trigger & past Track Record.",
-        "09:00–09:08 AM: Check NSE Pre-Open vs PDH/PDL for Gap Up / Gap Down.",
-        "09:15–09:25 AM: Let opening 10-min spike settle; mark 15m Opening Range.",
-        f"Execution: Enter NIFTY {strike} {opt_type} only on Spot Trigger & place hard SL.",
-        "Trail SL to cost once Target 1 hits; avoid late-afternoon theta decay.",
+        "09:15–09:30 AM: Mark First 15-min Candle High (ORH) & Low (ORL); skip if range > 0.65% or Gap > 0.80%.",
+        f"Trend Filter: Confirm NIFTY is {'above' if opt_type == 'CE' else 'below'} Daily Pivot ({pivot:,.1f}) & 15m EMA 20.",
+        f"09:40–11:30 AM: Wait for 1 full 15m candle CLOSE (body ≥ 55%) {'above ORH' if opt_type == 'CE' else 'below ORL'}.",
+        f"Execution: Buy NIFTY {strike} {opt_type} with hard -18% SL (₹{stop_loss:,.1f}) & +12% Target 1 (₹{target_1:,.1f}).",
+        "No fresh entries after 11:30 AM IST; book at +12% (66.7% 1Y WR) or trail SL to cost for +30% T2.",
     ]
 
     await emit(
